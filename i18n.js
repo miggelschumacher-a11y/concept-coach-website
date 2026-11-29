@@ -246,7 +246,7 @@ de: {
   'gloss.t10': 'Gesamtgewicht', 'gloss.d10': 'Summe aus Wiederholungen × Gewicht aller gezählten Sätze einer Einheit.',
 
   'footer.tagline': 'Das Trainingstagebuch für Kraftsport. Für Android bei Google Play.',
-  'footer.privacy': 'Datenschutzerklärung', 'footer.playMain': 'Bei Google Play laden', 'footer.playSub': 'Concept Coach',
+  'footer.privacy': 'Datenschutzerklärung', 'footer.imprint': 'Impressum', 'footer.playMain': 'Bei Google Play laden', 'footer.playSub': 'Concept Coach',
 
   'chart.legend.ok': 'Ziel erreicht', 'chart.legend.miss': 'Ziel verfehlt',
   'chart.legend.set': 'Satz', 'chart.legend.amrap': 'AMRAP-Satz', 'chart.legend.deload': 'Deload-Woche',
@@ -290,7 +290,7 @@ de: {
   'priv.s1.title': 'Verantwortlicher',
   'priv.s1.intro': 'Verantwortlich für die Datenverarbeitung im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:',
   'priv.s1.boxHtml': '<strong>Concept Coach</strong><br>Kontakt für Datenschutzanfragen: <a href="mailto:miggel.schumacher@gmail.com">miggel.schumacher@gmail.com</a>',
-  'priv.s1.note': 'Concept Coach ist ein Einzelentwickler-Projekt. Ein gesondertes Impressum kann – unabhängig von dieser Datenschutzerklärung – zusätzlich erforderlich sein.',
+  'priv.s1.note': 'Angaben zum Anbieter findest du im <a href="impressum.html">Impressum</a>.',
   'priv.s2.title': 'Trainingsdaten – bleiben auf deinem Gerät',
   'priv.s2.p1': 'Concept Coach speichert alle Inhalte, die du in der App anlegst – Trainingspläne, Einheiten, Sätze, Wiederholungen, Gewichte, geschätzte Maximalkraftwerte, Übungen sowie deine Hantel-/Scheiben-Ausrüstung – ausschließlich lokal in einer geräteeigenen Datenbank (IndexedDB) innerhalb der App.',
   'priv.s2.boxHead': 'Trainings-, Plan- und Ausrüstungsdaten',
@@ -335,7 +335,7 @@ de: {
   'priv.s10.title': 'Änderungen dieser Erklärung',
   'priv.s10.p1': 'Wir passen diese Datenschutzerklärung an, sobald sich der Funktionsumfang der App ändert (z. B. neue Dienste oder Berechtigungen). Die jeweils aktuelle Fassung ist über diese Seite abrufbar; das Datum oben zeigt den letzten Stand.',
   'priv.s11.title': 'Kontakt', 'priv.s11.cardH': 'Fragen zum Datenschutz?', 'priv.s11.cardP': 'Wir antworten dir gerne persönlich.',
-  'priv.footer': 'Diese Datenschutzerklärung wurde nach bestem Wissen auf Basis der tatsächlichen App-Funktionen erstellt, ersetzt aber keine individuelle Rechtsberatung. Bei rechtlichen Unsicherheiten – etwa zu einem zusätzlich erforderlichen Impressum – empfehlen wir die Prüfung durch eine:n Rechtsanwalt/Rechtsanwältin oder Datenschutzbeauftragte:n.'
+  'priv.footer': 'Diese Datenschutzerklärung wurde nach bestem Wissen auf Basis der tatsächlichen App-Funktionen erstellt, ersetzt aber keine individuelle Rechtsberatung. Bei rechtlichen Unsicherheiten empfehlen wir die Prüfung durch eine:n Rechtsanwalt/Rechtsanwältin oder Datenschutzbeauftragte:n.'
 },
 
 /* =========================================================== ENGLISH */
@@ -577,7 +577,7 @@ en: {
   'gloss.t10': 'Total weight', 'gloss.d10': 'The sum of reps × weight for all counted sets in a session.',
 
   'footer.tagline': 'The training log for strength sports. For Android on Google Play.',
-  'footer.privacy': 'Privacy Policy', 'footer.playMain': 'Get it on Google Play', 'footer.playSub': 'Concept Coach',
+  'footer.privacy': 'Privacy Policy', 'footer.imprint': 'Legal notice', 'footer.playMain': 'Get it on Google Play', 'footer.playSub': 'Concept Coach',
 
   'chart.legend.ok': 'Target hit', 'chart.legend.miss': 'Target missed',
   'chart.legend.set': 'Set', 'chart.legend.amrap': 'AMRAP set', 'chart.legend.deload': 'Deload week',
@@ -621,7 +621,7 @@ en: {
   'priv.s1.title': 'Data controller',
   'priv.s1.intro': 'The controller responsible for data processing under the General Data Protection Regulation (GDPR) is:',
   'priv.s1.boxHtml': '<strong>Concept Coach</strong><br>Contact for privacy inquiries: <a href="mailto:miggel.schumacher@gmail.com">miggel.schumacher@gmail.com</a>',
-  'priv.s1.note': 'Concept Coach is an independent-developer project. A separate legal notice (imprint) may additionally be required, independent of this privacy policy.',
+  'priv.s1.note': 'Details about the provider are in the <a href="impressum.html">Legal notice</a>.',
   'priv.s2.title': 'Training data – stays on your device',
   'priv.s2.p1': 'Concept Coach stores everything you create in the app – training plans, sessions, sets, reps, weights, estimated one-rep-max values, exercises, and your dumbbell/plate equipment – exclusively on-device in a local database (IndexedDB) inside the app.',
   'priv.s2.boxHead': 'Training, plan and equipment data',
@@ -666,7 +666,7 @@ en: {
   'priv.s10.title': 'Changes to this policy',
   'priv.s10.p1': 'We update this privacy policy whenever the app\'s functionality changes (e.g. new services or permissions). The current version is always available on this page; the date above shows the latest revision.',
   'priv.s11.title': 'Contact', 'priv.s11.cardH': 'Questions about privacy?', 'priv.s11.cardP': 'We\'re happy to answer you personally.',
-  'priv.footer': 'This privacy policy was prepared in good faith based on the app\'s actual functionality but does not replace individual legal advice. If you have legal concerns – for example about an additionally required legal notice (imprint) – we recommend having it reviewed by a lawyer or data protection officer.'
+  'priv.footer': 'This privacy policy was prepared in good faith based on the app\'s actual functionality but does not replace individual legal advice. If you have legal concerns, we recommend having it reviewed by a lawyer or data protection officer.'
 },
 
 /* =========================================================== ESPAÑOL */
@@ -909,7 +909,7 @@ es: {
   'gloss.t10': 'Peso total', 'gloss.d10': 'Suma de repeticiones × peso de todas las series contadas de una sesión.',
 
   'footer.tagline': 'El diario de entrenamiento de fuerza. Para Android en Google Play.',
-  'footer.privacy': 'Política de privacidad', 'footer.playMain': 'Consíguela en Google Play', 'footer.playSub': 'Concept Coach',
+  'footer.privacy': 'Política de privacidad', 'footer.imprint': 'Aviso legal', 'footer.playMain': 'Consíguela en Google Play', 'footer.playSub': 'Concept Coach',
 
   'chart.legend.ok': 'Objetivo cumplido', 'chart.legend.miss': 'Objetivo fallado',
   'chart.legend.set': 'Serie', 'chart.legend.amrap': 'Serie AMRAP', 'chart.legend.deload': 'Semana de deload',
@@ -953,7 +953,7 @@ es: {
   'priv.s1.title': 'Responsable',
   'priv.s1.intro': 'El responsable del tratamiento de datos en el sentido del Reglamento General de Protección de Datos (RGPD) es:',
   'priv.s1.boxHtml': '<strong>Concept Coach</strong><br>Contacto para consultas de privacidad: <a href="mailto:miggel.schumacher@gmail.com">miggel.schumacher@gmail.com</a>',
-  'priv.s1.note': 'Concept Coach es un proyecto de un desarrollador independiente. Puede ser necesario, además de esta política de privacidad, un aviso legal (impressum) independiente.',
+  'priv.s1.note': 'Los datos del proveedor figuran en el <a href="impressum.html">Aviso legal</a>.',
   'priv.s2.title': 'Datos de entrenamiento: permanecen en tu dispositivo',
   'priv.s2.p1': 'Concept Coach almacena todo el contenido que creas en la app —planes de entrenamiento, sesiones, series, repeticiones, pesos, valores estimados de fuerza máxima, ejercicios, así como tu equipamiento de mancuernas/discos— exclusivamente de forma local en una base de datos propia del dispositivo (IndexedDB) dentro de la app.',
   'priv.s2.boxHead': 'Datos de entrenamiento, planes y equipamiento',
@@ -995,7 +995,7 @@ es: {
   'priv.s10.title': 'Cambios en esta política',
   'priv.s10.p1': 'Adaptamos esta política de privacidad cuando cambia el alcance funcional de la app (p. ej., nuevos servicios o permisos). La versión actual siempre está disponible en esta página; la fecha indicada arriba muestra la última actualización.',
   'priv.s11.title': 'Contacto', 'priv.s11.cardH': '¿Preguntas sobre privacidad?', 'priv.s11.cardP': 'Con gusto te respondemos personalmente.',
-  'priv.footer': 'Esta política de privacidad se ha elaborado de buena fe a partir de las funciones reales de la app, pero no sustituye el asesoramiento jurídico individual. Si tienes dudas legales —por ejemplo, sobre un aviso legal (impressum) adicionalmente necesario— te recomendamos que lo revise un abogado o un delegado de protección de datos.'
+  'priv.footer': 'Esta política de privacidad se ha elaborado de buena fe a partir de las funciones reales de la app, pero no sustituye el asesoramiento jurídico individual. Si tienes dudas legales, te recomendamos que lo revise un abogado o un delegado de protección de datos.'
 },
 
 /* =========================================================== PORTUGUÊS */
@@ -1238,7 +1238,7 @@ pt: {
   'gloss.t10': 'Peso total', 'gloss.d10': 'Soma de repetições × peso de todas as séries contadas de uma sessão.',
 
   'footer.tagline': 'O diário de treino de força. Para Android no Google Play.',
-  'footer.privacy': 'Política de Privacidade', 'footer.playMain': 'Obter no Google Play', 'footer.playSub': 'Concept Coach',
+  'footer.privacy': 'Política de Privacidade', 'footer.imprint': 'Aviso legal', 'footer.playMain': 'Obter no Google Play', 'footer.playSub': 'Concept Coach',
 
   'chart.legend.ok': 'Objetivo atingido', 'chart.legend.miss': 'Objetivo falhado',
   'chart.legend.set': 'Série', 'chart.legend.amrap': 'Série AMRAP', 'chart.legend.deload': 'Semana de deload',
@@ -1282,7 +1282,7 @@ pt: {
   'priv.s1.title': 'Responsável',
   'priv.s1.intro': 'O responsável pelo tratamento de dados nos termos do Regulamento Geral sobre a Proteção de Dados (RGPD) é:',
   'priv.s1.boxHtml': '<strong>Concept Coach</strong><br>Contacto para questões de privacidade: <a href="mailto:miggel.schumacher@gmail.com">miggel.schumacher@gmail.com</a>',
-  'priv.s1.note': 'Concept Coach é um projeto de programador independente. Pode ser necessário, independentemente desta política de privacidade, um aviso legal (impressum) próprio.',
+  'priv.s1.note': 'Os dados do fornecedor encontram-se no <a href="impressum.html">Aviso legal</a>.',
   'priv.s2.title': 'Dados de treino – ficam no teu dispositivo',
   'priv.s2.p1': 'A Concept Coach guarda todo o conteúdo que crias na app – planos de treino, sessões, séries, repetições, pesos, valores estimados de força máxima, exercícios, bem como o teu equipamento de halteres/discos – exclusivamente de forma local numa base de dados do próprio dispositivo (IndexedDB) dentro da app.',
   'priv.s2.boxHead': 'Dados de treino, planos e equipamento',
@@ -1324,7 +1324,7 @@ pt: {
   'priv.s10.title': 'Alterações a esta política',
   'priv.s10.p1': 'Atualizamos esta política de privacidade sempre que o âmbito funcional da app muda (p. ex., novos serviços ou permissões). A versão atual está sempre disponível nesta página; a data acima indica a última atualização.',
   'priv.s11.title': 'Contacto', 'priv.s11.cardH': 'Perguntas sobre privacidade?', 'priv.s11.cardP': 'Respondemos-te com todo o gosto pessoalmente.',
-  'priv.footer': 'Esta política de privacidade foi elaborada de boa fé com base nas funcionalidades reais da app, mas não substitui aconselhamento jurídico individual. Em caso de dúvidas legais – por exemplo, sobre um aviso legal (impressum) adicionalmente necessário – recomendamos a revisão por um advogado ou encarregado de proteção de dados.'
+  'priv.footer': 'Esta política de privacidade foi elaborada de boa fé com base nas funcionalidades reais da app, mas não substitui aconselhamento jurídico individual. Em caso de dúvidas legais, recomendamos a revisão por um advogado ou encarregado de proteção de dados.'
 },
 
 /* =========================================================== ITALIANO */
@@ -1567,7 +1567,7 @@ it: {
   'gloss.t10': 'Peso totale', 'gloss.d10': 'Somma di ripetizioni × peso di tutte le serie contate in una sessione.',
 
   'footer.tagline': 'Il diario di allenamento per la forza. Per Android su Google Play.',
-  'footer.privacy': 'Informativa sulla privacy', 'footer.playMain': 'Scaricala su Google Play', 'footer.playSub': 'Concept Coach',
+  'footer.privacy': 'Informativa sulla privacy', 'footer.imprint': 'Note legali', 'footer.playMain': 'Scaricala su Google Play', 'footer.playSub': 'Concept Coach',
 
   'chart.legend.ok': 'Obiettivo raggiunto', 'chart.legend.miss': 'Obiettivo mancato',
   'chart.legend.set': 'Serie', 'chart.legend.amrap': 'Serie AMRAP', 'chart.legend.deload': 'Settimana di deload',
@@ -1611,7 +1611,7 @@ it: {
   'priv.s1.title': 'Titolare del trattamento',
   'priv.s1.intro': 'Il titolare del trattamento dei dati ai sensi del Regolamento generale sulla protezione dei dati (GDPR) è:',
   'priv.s1.boxHtml': '<strong>Concept Coach</strong><br>Contatto per richieste sulla privacy: <a href="mailto:miggel.schumacher@gmail.com">miggel.schumacher@gmail.com</a>',
-  'priv.s1.note': 'Concept Coach è un progetto di uno sviluppatore indipendente. Potrebbe essere necessaria, indipendentemente da questa informativa, anche una nota legale (impressum) separata.',
+  'priv.s1.note': 'I dati del fornitore si trovano nelle <a href="impressum.html">Note legali</a>.',
   'priv.s2.title': 'Dati di allenamento – restano sul tuo dispositivo',
   'priv.s2.p1': 'Concept Coach memorizza tutti i contenuti che crei nell\'app – piani di allenamento, sessioni, serie, ripetizioni, pesi, valori stimati di forza massima, esercizi e la tua attrezzatura di manubri/dischi – esclusivamente in locale in un database proprio del dispositivo (IndexedDB) all\'interno dell\'app.',
   'priv.s2.boxHead': 'Dati di allenamento, piani e attrezzatura',
@@ -1653,7 +1653,7 @@ it: {
   'priv.s10.title': 'Modifiche alla presente informativa',
   'priv.s10.p1': 'Adeguiamo questa informativa sulla privacy non appena cambia l\'ambito funzionale dell\'app (ad es. nuovi servizi o permessi). La versione attuale è sempre disponibile su questa pagina; la data in alto indica l\'ultimo aggiornamento.',
   'priv.s11.title': 'Contatti', 'priv.s11.cardH': 'Domande sulla privacy?', 'priv.s11.cardP': 'Siamo felici di risponderti personalmente.',
-  'priv.footer': 'Questa informativa sulla privacy è stata redatta in buona fede sulla base delle funzioni effettive dell\'app, ma non sostituisce una consulenza legale individuale. In caso di dubbi legali – ad esempio su una nota legale (impressum) eventualmente necessaria – ti consigliamo di farla verificare da un avvocato o da un responsabile della protezione dei dati.'
+  'priv.footer': 'Questa informativa sulla privacy è stata redatta in buona fede sulla base delle funzioni effettive dell\'app, ma non sostituisce una consulenza legale individuale. In caso di dubbi legali, ti consigliamo di farla verificare da un avvocato o da un responsabile della protezione dei dati.'
 },
 
 /* =========================================================== NEDERLANDS */
@@ -1896,7 +1896,7 @@ nl: {
   'gloss.t10': 'Totaalgewicht', 'gloss.d10': 'Som van herhalingen × gewicht van alle geteld sets van een sessie.',
 
   'footer.tagline': 'Het trainingsdagboek voor krachtsport. Voor Android op Google Play.',
-  'footer.privacy': 'Privacybeleid', 'footer.playMain': 'Op Google Play', 'footer.playSub': 'Concept Coach',
+  'footer.privacy': 'Privacybeleid', 'footer.imprint': 'Colofon', 'footer.playMain': 'Op Google Play', 'footer.playSub': 'Concept Coach',
 
   'chart.legend.ok': 'Doel gehaald', 'chart.legend.miss': 'Doel gemist',
   'chart.legend.set': 'Set', 'chart.legend.amrap': 'AMRAP-set', 'chart.legend.deload': 'Deload-week',
@@ -1940,7 +1940,7 @@ nl: {
   'priv.s1.title': 'Verwerkingsverantwoordelijke',
   'priv.s1.intro': 'Verantwoordelijk voor de gegevensverwerking in de zin van de Algemene Verordening Gegevensbescherming (AVG) is:',
   'priv.s1.boxHtml': '<strong>Concept Coach</strong><br>Contact voor privacyvragen: <a href="mailto:miggel.schumacher@gmail.com">miggel.schumacher@gmail.com</a>',
-  'priv.s1.note': 'Concept Coach is een project van een individuele ontwikkelaar. Onafhankelijk van dit privacybeleid kan een aparte disclaimer/colofon (impressum) aanvullend vereist zijn.',
+  'priv.s1.note': 'Gegevens over de aanbieder staan in het <a href="impressum.html">Colofon</a>.',
   'priv.s2.title': 'Trainingsgegevens – blijven op je apparaat',
   'priv.s2.p1': 'Concept Coach slaat alle content die je in de app aanmaakt – trainingsplannen, sessies, sets, herhalingen, gewichten, geschatte maximale krachtwaarden, oefeningen en je halter-/schijvenuitrusting – uitsluitend lokaal op in een eigen database op het apparaat (IndexedDB) binnen de app.',
   'priv.s2.boxHead': 'Trainings-, plan- en uitrustingsgegevens',
@@ -1982,7 +1982,7 @@ nl: {
   'priv.s10.title': 'Wijzigingen in dit beleid',
   'priv.s10.p1': 'We passen dit privacybeleid aan zodra de functionaliteit van de app verandert (bijv. nieuwe diensten of toestemmingen). De actuele versie is altijd via deze pagina te raadplegen; de datum bovenaan toont de laatste stand.',
   'priv.s11.title': 'Contact', 'priv.s11.cardH': 'Vragen over privacy?', 'priv.s11.cardP': 'We beantwoorden je vraag graag persoonlijk.',
-  'priv.footer': 'Dit privacybeleid is naar eer en geweten opgesteld op basis van de daadwerkelijke functies van de app, maar vervangt geen individueel juridisch advies. Bij juridische onzekerheden – bijvoorbeeld over een aanvullend vereist colofon (impressum) – raden we aan dit te laten controleren door een advocaat of functionaris voor gegevensbescherming.'
+  'priv.footer': 'Dit privacybeleid is naar eer en geweten opgesteld op basis van de daadwerkelijke functies van de app, maar vervangt geen individueel juridisch advies. Bij juridische onzekerheden, raden we aan dit te laten controleren door een advocaat of functionaris voor gegevensbescherming.'
 },
 
 /* =========================================================== POLSKI */
@@ -2225,7 +2225,7 @@ pl: {
   'gloss.t10': 'Łączny ciężar', 'gloss.d10': 'Suma powtórzeń × ciężar wszystkich policzonych serii sesji.',
 
   'footer.tagline': 'Dziennik treningowy sportów siłowych. Na Androida w Google Play.',
-  'footer.privacy': 'Polityka prywatności', 'footer.playMain': 'Pobierz z Google Play', 'footer.playSub': 'Concept Coach',
+  'footer.privacy': 'Polityka prywatności', 'footer.imprint': 'Nota prawna', 'footer.playMain': 'Pobierz z Google Play', 'footer.playSub': 'Concept Coach',
 
   'chart.legend.ok': 'Cel osiągnięty', 'chart.legend.miss': 'Cel nieosiągnięty',
   'chart.legend.set': 'Seria', 'chart.legend.amrap': 'Seria AMRAP', 'chart.legend.deload': 'Tydzień deloadu',
@@ -2269,7 +2269,7 @@ pl: {
   'priv.s1.title': 'Administrator',
   'priv.s1.intro': 'Administratorem danych w rozumieniu Rozporządzenia o Ochronie Danych Osobowych (RODO) jest:',
   'priv.s1.boxHtml': '<strong>Concept Coach</strong><br>Kontakt w sprawach ochrony danych: <a href="mailto:miggel.schumacher@gmail.com">miggel.schumacher@gmail.com</a>',
-  'priv.s1.note': 'Concept Coach to projekt niezależnego dewelopera. Niezależnie od niniejszej polityki prywatności, dodatkowo może być wymagana odrębna nota prawna (impressum).',
+  'priv.s1.note': 'Dane dostawcy: <a href="impressum.html">Nota prawna</a>.',
   'priv.s2.title': 'Dane treningowe – pozostają na Twoim urządzeniu',
   'priv.s2.p1': 'Concept Coach zapisuje wszystkie treści, które tworzysz w aplikacji – plany treningowe, sesje, serie, powtórzenia, ciężary, szacowane wartości maksymalnej siły, ćwiczenia oraz Twój sprzęt (hantle/talerze) – wyłącznie lokalnie, w bazie danych na urządzeniu (IndexedDB) wewnątrz aplikacji.',
   'priv.s2.boxHead': 'Dane treningowe, planów i sprzętu',
@@ -2311,7 +2311,7 @@ pl: {
   'priv.s10.title': 'Zmiany niniejszej polityki',
   'priv.s10.p1': 'Dostosowujemy niniejszą politykę prywatności, gdy tylko zmienia się zakres funkcjonalny aplikacji (np. nowe usługi lub uprawnienia). Aktualna wersja jest zawsze dostępna na tej stronie; data na górze pokazuje ostatnią aktualizację.',
   'priv.s11.title': 'Kontakt', 'priv.s11.cardH': 'Pytania dotyczące prywatności?', 'priv.s11.cardP': 'Chętnie odpowiemy Ci osobiście.',
-  'priv.footer': 'Niniejsza polityka prywatności została sporządzona w dobrej wierze na podstawie faktycznych funkcji aplikacji, ale nie zastępuje indywidualnej porady prawnej. W razie wątpliwości prawnych – na przykład co do dodatkowo wymaganej noty prawnej (impressum) – zalecamy skonsultowanie się z prawnikiem lub inspektorem ochrony danych.'
+  'priv.footer': 'Niniejsza polityka prywatności została sporządzona w dobrej wierze na podstawie faktycznych funkcji aplikacji, ale nie zastępuje indywidualnej porady prawnej. W razie wątpliwości prawnych, zalecamy skonsultowanie się z prawnikiem lub inspektorem ochrony danych.'
 },
 
 /* =========================================================== РУССКИЙ */
@@ -2554,7 +2554,7 @@ ru: {
   'gloss.t10': 'Общий тоннаж', 'gloss.d10': 'Сумма повторений × вес всех засчитанных подходов тренировки.',
 
   'footer.tagline': 'Дневник силовых тренировок. Для Android в Google Play.',
-  'footer.privacy': 'Политика конфиденциальности', 'footer.playMain': 'Скачать в Google Play', 'footer.playSub': 'Concept Coach',
+  'footer.privacy': 'Политика конфиденциальности', 'footer.imprint': 'Выходные данные', 'footer.playMain': 'Скачать в Google Play', 'footer.playSub': 'Concept Coach',
 
   'chart.legend.ok': 'Цель достигнута', 'chart.legend.miss': 'Цель не достигнута',
   'chart.legend.set': 'Подход', 'chart.legend.amrap': 'Подход AMRAP', 'chart.legend.deload': 'Неделя делоада',
@@ -2598,7 +2598,7 @@ ru: {
   'priv.s1.title': 'Оператор данных',
   'priv.s1.intro': 'Ответственным за обработку данных в понимании Общего регламента по защите данных (GDPR) является:',
   'priv.s1.boxHtml': '<strong>Concept Coach</strong><br>Контакт по вопросам конфиденциальности: <a href="mailto:miggel.schumacher@gmail.com">miggel.schumacher@gmail.com</a>',
-  'priv.s1.note': 'Concept Coach – это проект независимого разработчика. Независимо от настоящей политики конфиденциальности, дополнительно может потребоваться отдельное юридическое уведомление (импрессум).',
+  'priv.s1.note': 'Сведения о поставщике: <a href="impressum.html">Выходные данные</a>.',
   'priv.s2.title': 'Тренировочные данные – остаются на твоём устройстве',
   'priv.s2.p1': 'Concept Coach сохраняет всё содержимое, которое ты создаёшь в приложении, – тренировочные планы, тренировки, подходы, повторения, веса, оценочные значения максимальной силы, упражнения, а также твоё оборудование (гантели/блины), – исключительно локально, в собственной базе данных устройства (IndexedDB) внутри приложения.',
   'priv.s2.boxHead': 'Данные тренировок, планов и оборудования',
@@ -2640,7 +2640,7 @@ ru: {
   'priv.s10.title': 'Изменения настоящей политики',
   'priv.s10.p1': 'Мы обновляем эту политику конфиденциальности, как только меняется функциональность приложения (например, появляются новые сервисы или разрешения). Актуальная версия всегда доступна на этой странице; дата вверху показывает последнее обновление.',
   'priv.s11.title': 'Контакты', 'priv.s11.cardH': 'Вопросы о конфиденциальности?', 'priv.s11.cardP': 'Мы с радостью ответим тебе лично.',
-  'priv.footer': 'Настоящая политика конфиденциальности составлена добросовестно на основе фактических функций приложения, но не заменяет индивидуальную юридическую консультацию. При наличии юридических сомнений – например, относительно дополнительно требуемого юридического уведомления (импрессума) – рекомендуем обратиться за проверкой к юристу или специалисту по защите данных.'
+  'priv.footer': 'Настоящая политика конфиденциальности составлена добросовестно на основе фактических функций приложения, но не заменяет индивидуальную юридическую консультацию. При наличии юридических сомнений, рекомендуем обратиться за проверкой к юристу или специалисту по защите данных.'
 },
 
 /* =========================================================== MAGYAR */
@@ -2883,7 +2883,7 @@ hu: {
   'gloss.t10': 'Össztömeg', 'gloss.d10': 'Egy edzés összes számított szettjének ismétlés × súly összege.',
 
   'footer.tagline': 'Az erősportos edzésnapló. Androidra, a Google Playen.',
-  'footer.privacy': 'Adatvédelmi szabályzat', 'footer.playMain': 'Szerezd meg a Google Play-en', 'footer.playSub': 'Concept Coach',
+  'footer.privacy': 'Adatvédelmi szabályzat', 'footer.imprint': 'Impresszum', 'footer.playMain': 'Szerezd meg a Google Play-en', 'footer.playSub': 'Concept Coach',
 
   'chart.legend.ok': 'Cél teljesítve', 'chart.legend.miss': 'Cél elmulasztva',
   'chart.legend.set': 'Szett', 'chart.legend.amrap': 'AMRAP-szett', 'chart.legend.deload': 'Deload hét',
@@ -2927,7 +2927,7 @@ hu: {
   'priv.s1.title': 'Adatkezelő',
   'priv.s1.intro': 'Az Általános Adatvédelmi Rendelet (GDPR) értelmében az adatkezelésért felelős:',
   'priv.s1.boxHtml': '<strong>Concept Coach</strong><br>Kapcsolat adatvédelmi kérdésekben: <a href="mailto:miggel.schumacher@gmail.com">miggel.schumacher@gmail.com</a>',
-  'priv.s1.note': 'A Concept Coach egy egyéni fejlesztő projektje. Ettől az adatvédelmi tájékoztatótól függetlenül külön impresszum is szükséges lehet.',
+  'priv.s1.note': 'A szolgáltató adatai: <a href="impressum.html">Impresszum</a>.',
   'priv.s2.title': 'Edzésadatok – az eszközödön maradnak',
   'priv.s2.p1': 'A Concept Coach minden tartalmat, amelyet az alkalmazásban létrehozol – edzésterveket, edzéseket, szetteket, ismétléseket, súlyokat, becsült maximális erőértékeket, gyakorlatokat, valamint a súlyzó-/tárcsafelszerelésedet –, kizárólag helyben, az alkalmazáson belüli, eszközön tárolt adatbázisban (IndexedDB) menti.',
   'priv.s2.boxHead': 'Edzés-, terv- és felszerelésadatok',
@@ -2969,7 +2969,7 @@ hu: {
   'priv.s10.title': 'A jelen tájékoztató módosításai',
   'priv.s10.p1': 'Ezt az adatvédelmi tájékoztatót akkor frissítjük, amikor az alkalmazás funkcionalitása változik (pl. új szolgáltatások vagy engedélyek). A mindenkori aktuális verzió ezen az oldalon érhető el; a fenti dátum mutatja az utolsó frissítést.',
   'priv.s11.title': 'Kapcsolat', 'priv.s11.cardH': 'Kérdésed van adatvédelemmel kapcsolatban?', 'priv.s11.cardP': 'Szívesen válaszolunk személyesen.',
-  'priv.footer': 'Ezt az adatvédelmi tájékoztatót legjobb tudásunk szerint, az alkalmazás tényleges funkciói alapján készítettük, de nem helyettesíti az egyedi jogi tanácsadást. Jogi bizonytalanság esetén – például egy esetlegesen szükséges impresszummal kapcsolatban – javasoljuk ügyvéd vagy adatvédelmi tisztviselő általi ellenőrzését.'
+  'priv.footer': 'Ezt az adatvédelmi tájékoztatót legjobb tudásunk szerint, az alkalmazás tényleges funkciói alapján készítettük, de nem helyettesíti az egyedi jogi tanácsadást. Jogi bizonytalanság esetén, javasoljuk ügyvéd vagy adatvédelmi tisztviselő általi ellenőrzését.'
 },
 
 /* =========================================================== DANSK */
@@ -3294,7 +3294,7 @@ da: {
   'gloss.t10': 'Total vægt',
   'gloss.d10': 'Summen af reps × vægt for alle talte sæt i en session.',
   'footer.tagline': 'Træningsloggen til styrkesport. Til Android på Google Play.',
-  'footer.privacy': 'Privatlivspolitik',
+  'footer.privacy': 'Privatlivspolitik', 'footer.imprint': 'Kolofon',
   'footer.playMain': 'Hent den på Google Play',
   'footer.playSub': 'Concept Coach',
   'chart.legend.ok': 'Mål ramt',
@@ -3361,7 +3361,7 @@ da: {
   'priv.s1.title': 'Dataansvarlig',
   'priv.s1.intro': 'Den dataansvarlige for databehandlingen i henhold til den generelle forordning om databeskyttelse (GDPR) er:',
   'priv.s1.boxHtml': '<strong>Concept Coach</strong><br>Kontakt vedrørende databeskyttelsesspørgsmål: <a href="mailto:miggel.schumacher@gmail.com">miggel.schumacher@gmail.com</a>',
-  'priv.s1.note': 'Concept Coach er et uafhængigt udviklerprojekt. Der kan derudover være krav om en separat juridisk meddelelse (impressum), uafhængigt af denne privatlivspolitik.',
+  'priv.s1.note': 'Oplysninger om udbyderen findes i <a href="impressum.html">Kolofon</a>.',
   'priv.s2.title': 'Træningsdata – forbliver på din enhed',
   'priv.s2.p1': 'Concept Coach gemmer alt, du opretter i appen – træningsplaner, sessioner, sæt, reps, vægte, estimerede one-rep-max-værdier, øvelser og dit håndvægts-/vægtskiveudstyr – udelukkende på enheden i en lokal database (IndexedDB) i appen.',
   'priv.s2.boxHead': 'Trænings-, plan- og udstyrsdata',
@@ -3414,7 +3414,7 @@ da: {
   'priv.s11.title': 'Kontakt',
   'priv.s11.cardH': 'Spørgsmål om databeskyttelse?',
   'priv.s11.cardP': 'Vi svarer gerne personligt.',
-  'priv.footer': 'Denne privatlivspolitik er udarbejdet i god tro baseret på appens faktiske funktionalitet, men erstatter ikke individuel juridisk rådgivning. Hvis du har juridiske bekymringer – f.eks. om en yderligere påkrævet juridisk meddelelse (impressum) – anbefaler vi, at den gennemgås af en advokat eller databeskyttelsesrådgiver.',
+  'priv.footer': 'Denne privatlivspolitik er udarbejdet i god tro baseret på appens faktiske funktionalitet, men erstatter ikke individuel juridisk rådgivning. Hvis du har juridiske bekymringer, anbefaler vi, at den gennemgås af en advokat eller databeskyttelsesrådgiver.',
 },
 /* =========================================================== ZHONGWEN */
 zh: {
@@ -3738,7 +3738,7 @@ zh: {
   'gloss.t10': '总重量',
   'gloss.d10': '一次训练单元中所有计入组数的次数 × 重量总和。',
   'footer.tagline': '力量运动训练日志。Android 版，登陆 Google Play。',
-  'footer.privacy': '隐私政策',
+  'footer.privacy': '隐私政策', 'footer.imprint': '法律声明',
   'footer.playMain': '前往 Google Play 下载',
   'footer.playSub': 'Concept Coach',
   'chart.legend.ok': '达成目标',
@@ -3805,7 +3805,7 @@ zh: {
   'priv.s1.title': '数据控制者',
   'priv.s1.intro': '根据《通用数据保护条例》（GDPR），负责数据处理的控制者为：',
   'priv.s1.boxHtml': '<strong>Concept Coach</strong><br>隐私相关咨询联系方式：<a href="mailto:miggel.schumacher@gmail.com">miggel.schumacher@gmail.com</a>',
-  'priv.s1.note': 'Concept Coach 是一个独立开发者项目。除本隐私政策外，可能还需要单独提供法律声明（版权信息/Impressum）。',
+  'priv.s1.note': '提供者信息请见<a href="impressum.html">法律声明</a>。',
   'priv.s2.title': '训练数据——保存在您的设备上',
   'priv.s2.p1': 'Concept Coach 会将您在应用中创建的所有内容——训练计划、训练单元、组数、次数、重量、估算的单次最大重量、动作，以及您的哑铃/杠铃片装备——仅存储在应用内设备本地的数据库（IndexedDB）中。',
   'priv.s2.boxHead': '训练、计划与装备数据',
@@ -3858,7 +3858,7 @@ zh: {
   'priv.s11.title': '联系方式',
   'priv.s11.cardH': '对隐私有疑问？',
   'priv.s11.cardP': '我们很乐意亲自为您解答。',
-  'priv.footer': '本隐私政策是基于应用实际功能善意编写的，但不能替代个别的法律咨询。如果您有法律方面的疑虑——例如是否需要额外提供法律声明（版权信息/Impressum）——我们建议您咨询律师或数据保护官进行审核。',
+  'priv.footer': '本隐私政策是基于应用实际功能善意编写的，但不能替代个别的法律咨询。如果您有法律方面的疑虑，我们建议您咨询律师或数据保护官进行审核。',
 },
 /* =========================================================== NORSK */
 no: {
@@ -4182,7 +4182,7 @@ no: {
   'gloss.t10': 'Total vekt',
   'gloss.d10': 'Summen av reps × vekt for alle tellende sett i en økt.',
   'footer.tagline': 'Treningsloggen for styrkeidrett. For Android på Google Play.',
-  'footer.privacy': 'Personvernerklæring',
+  'footer.privacy': 'Personvernerklæring', 'footer.imprint': 'Kolofon',
   'footer.playMain': 'Last ned på Google Play',
   'footer.playSub': 'Concept Coach',
   'chart.legend.ok': 'Mål nådd',
@@ -4249,7 +4249,7 @@ no: {
   'priv.s1.title': 'Behandlingsansvarlig',
   'priv.s1.intro': 'Behandlingsansvarlig for databehandlingen i henhold til den generelle personvernforordningen (GDPR) er:',
   'priv.s1.boxHtml': '<strong>Concept Coach</strong><br>Kontakt for personvernhenvendelser: <a href="mailto:miggel.schumacher@gmail.com">miggel.schumacher@gmail.com</a>',
-  'priv.s1.note': 'Concept Coach er et uavhengig utviklerprosjekt. Et separat juridisk dokument (impressum) kan i tillegg være påkrevd, uavhengig av denne personvernerklæringen.',
+  'priv.s1.note': 'Opplysninger om tilbyderen finnes i <a href="impressum.html">Kolofon</a>.',
   'priv.s2.title': 'Treningsdata – forblir på enheten din',
   'priv.s2.p1': 'Concept Coach lagrer alt du oppretter i appen – treningsplaner, økter, sett, reps, vekter, estimerte one-rep-max-verdier, øvelser og ditt hantel-/vektskiveutstyr – utelukkende på enheten i en lokal database (IndexedDB) inne i appen.',
   'priv.s2.boxHead': 'Trenings-, plan- og utstyrsdata',
@@ -4302,7 +4302,7 @@ no: {
   'priv.s11.title': 'Kontakt',
   'priv.s11.cardH': 'Spørsmål om personvern?',
   'priv.s11.cardP': 'Vi svarer deg gjerne personlig.',
-  'priv.footer': 'Denne personvernerklæringen er utarbeidet i god tro basert på appens faktiske funksjonalitet, men erstatter ikke individuell juridisk rådgivning. Hvis du har juridiske bekymringer – for eksempel om et ytterligere påkrevd juridisk dokument (impressum) – anbefaler vi å få det vurdert av en advokat eller et personvernombud.',
+  'priv.footer': 'Denne personvernerklæringen er utarbeidet i god tro basert på appens faktiske funksjonalitet, men erstatter ikke individuell juridisk rådgivning. Hvis du har juridiske bekymringer, anbefaler vi å få det vurdert av en advokat eller et personvernombud.',
 },
 /* =========================================================== CESTINA */
 cs: {
@@ -4626,7 +4626,7 @@ cs: {
   'gloss.t10': 'Celková váha',
   'gloss.d10': 'Součet opakování × váha za všechny počítané série v tréninku.',
   'footer.tagline': 'Tréninkový deník pro silové sporty. Pro Android na Google Play.',
-  'footer.privacy': 'Zásady ochrany osobních údajů',
+  'footer.privacy': 'Zásady ochrany osobních údajů', 'footer.imprint': 'Tiráž',
   'footer.playMain': 'Stáhnout na Google Play',
   'footer.playSub': 'Concept Coach',
   'chart.legend.ok': 'Cíl splněn',
@@ -4693,7 +4693,7 @@ cs: {
   'priv.s1.title': 'Správce údajů',
   'priv.s1.intro': 'Správcem odpovědným za zpracování údajů podle Obecného nařízení o ochraně osobních údajů (GDPR) je:',
   'priv.s1.boxHtml': '<strong>Concept Coach</strong><br>Kontakt pro dotazy ohledně ochrany osobních údajů: <a href="mailto:miggel.schumacher@gmail.com">miggel.schumacher@gmail.com</a>',
-  'priv.s1.note': 'Concept Coach je projekt nezávislého vývojáře. Nezávisle na těchto zásadách ochrany osobních údajů může být dodatečně vyžadováno samostatné právní oznámení (tiráž/impressum).',
+  'priv.s1.note': 'Údaje o poskytovateli: <a href="impressum.html">Tiráž</a>.',
   'priv.s2.title': 'Tréninková data – zůstávají ve Vašem zařízení',
   'priv.s2.p1': 'Concept Coach ukládá vše, co v aplikaci vytvoříte – tréninkové plány, tréninky, série, opakování, váhy, odhadované hodnoty maxima na jedno opakování, cviky a Vaše vybavení (činky/kotouče) – výhradně v zařízení, v místní databázi (IndexedDB) uvnitř aplikace.',
   'priv.s2.boxHead': 'Tréninková data, data plánů a vybavení',
@@ -4746,7 +4746,7 @@ cs: {
   'priv.s11.title': 'Kontakt',
   'priv.s11.cardH': 'Máte dotazy ohledně ochrany osobních údajů?',
   'priv.s11.cardP': 'Rádi Vám osobně odpovíme.',
-  'priv.footer': 'Tyto zásady ochrany osobních údajů byly vypracovány v dobré víře na základě skutečné funkčnosti aplikace, ale nenahrazují individuální právní poradenství. Pokud máte právní obavy – například ohledně dodatečně vyžadovaného právního oznámení (tiráže) – doporučujeme nechat je zkontrolovat advokátem nebo pověřencem pro ochranu osobních údajů.',
+  'priv.footer': 'Tyto zásady ochrany osobních údajů byly vypracovány v dobré víře na základě skutečné funkčnosti aplikace, ale nenahrazují individuální právní poradenství. Pokud máte právní obavy, doporučujeme nechat je zkontrolovat advokátem nebo pověřencem pro ochranu osobních údajů.',
 },
 /* =========================================================== ARABIC */
 ar: {
@@ -5083,7 +5083,7 @@ ar: {
   'gloss.d10': 'مجموع التكرارات × الوزن لجميع المجموعات المحتسبة في الجلسة.',
 
   'footer.tagline': 'سجل التدريب لرياضات القوة. لأجهزة Android عبر Google Play.',
-  'footer.privacy': 'سياسة الخصوصية',
+  'footer.privacy': 'سياسة الخصوصية', 'footer.imprint': 'البيانات القانونية',
   'footer.playMain': 'حمّله من Google Play',
   'footer.playSub': 'Concept Coach',
 
@@ -5152,7 +5152,7 @@ ar: {
   'priv.s1.title': 'الجهة المسؤولة عن البيانات',
   'priv.s1.intro': 'الجهة المسؤولة عن معالجة البيانات بموجب اللائحة العامة لحماية البيانات (GDPR) هي:',
   'priv.s1.boxHtml': '<strong>Concept Coach</strong><br>للتواصل بخصوص استفسارات الخصوصية: <a href="mailto:miggel.schumacher@gmail.com">miggel.schumacher@gmail.com</a>',
-  'priv.s1.note': 'Concept Coach مشروع من تطوير مستقل. وقد يكون إشعار قانوني منفصل (بيان ناشر) مطلوبًا بالإضافة إلى ذلك، بشكل مستقل عن سياسة الخصوصية هذه.',
+  'priv.s1.note': 'بيانات مقدّم الخدمة: <a href="impressum.html">البيانات القانونية</a>.',
   'priv.s2.title': 'بيانات التدريب – تبقى على جهازك',
   'priv.s2.p1': 'يخزّن Concept Coach كل ما تنشئه داخل التطبيق – خطط التدريب، والجلسات، والمجموعات، والتكرارات، والأوزان، وقيم الحد الأقصى المقدَّرة لتكرار واحد، والتمارين، ومعدات الأوزان الحرة والأقراص الخاصة بك – حصريًا على الجهاز، في قاعدة بيانات محلية (IndexedDB) داخل التطبيق.',
   'priv.s2.boxHead': 'بيانات التدريب والخطط والمعدات',
@@ -5205,7 +5205,7 @@ ar: {
   'priv.s11.title': 'التواصل',
   'priv.s11.cardH': 'لديك أسئلة حول الخصوصية؟',
   'priv.s11.cardP': 'يسعدنا الإجابة عليك شخصيًا.',
-  'priv.footer': 'أُعدّت سياسة الخصوصية هذه بحسن نية استنادًا إلى الوظائف الفعلية للتطبيق، لكنها لا تحل محل الاستشارة القانونية الفردية. وإذا كانت لديك مخاوف قانونية – على سبيل المثال بشأن إشعار قانوني إضافي مطلوب (بيان ناشر) – فإننا نوصي بمراجعته من قِبل محامٍ أو مسؤول حماية بيانات.',
+  'priv.footer': 'أُعدّت سياسة الخصوصية هذه بحسن نية استنادًا إلى الوظائف الفعلية للتطبيق، لكنها لا تحل محل الاستشارة القانونية الفردية. وإذا كانت لديك مخاوف قانونية، فإننا نوصي بمراجعته من قِبل محامٍ أو مسؤول حماية بيانات.',
 },
 /* =========================================================== NIHONGO */
 ja: {
@@ -5529,7 +5529,7 @@ ja: {
   'gloss.t10': '総重量',
   'gloss.d10': 'セッション内でカウントされたすべてのセットの、レップ数×重量の合計です。',
   'footer.tagline': 'ストレングストレーニングのためのトレーニングログ。Android向け、Google Playにて。',
-  'footer.privacy': 'プライバシーポリシー',
+  'footer.privacy': 'プライバシーポリシー', 'footer.imprint': '運営者情報',
   'footer.playMain': 'Google Playで手に入れる',
   'footer.playSub': 'Concept Coach',
   'chart.legend.ok': '目標達成',
@@ -5596,7 +5596,7 @@ ja: {
   'priv.s1.title': 'データ管理者',
   'priv.s1.intro': 'EU一般データ保護規則（GDPR）に基づくデータ処理の責任者は以下の通りです。',
   'priv.s1.boxHtml': '<strong>Concept Coach</strong><br>プライバシーに関するお問い合わせ先：<a href="mailto:miggel.schumacher@gmail.com">miggel.schumacher@gmail.com</a>',
-  'priv.s1.note': 'Concept Coachは個人開発者によるプロジェクトです。本プライバシーポリシーとは別に、追加の法的表記（インプリント）が必要となる場合があります。',
+  'priv.s1.note': '提供者の情報は<a href="impressum.html">運営者情報</a>をご覧ください。',
   'priv.s2.title': 'トレーニングデータ――お使いの端末に保存されます',
   'priv.s2.p1': 'Concept Coachは、あなたがアプリ内で作成するすべてのデータ――トレーニングプラン、セッション、セット、レップ数、重量、推定1レップマックス値、エクササイズ、ダンベル／プレート器具――を、アプリ内のローカルデータベース（IndexedDB）にのみ、端末上で保存します。',
   'priv.s2.boxHead': 'トレーニング、プラン、器具データ',
@@ -5649,7 +5649,7 @@ ja: {
   'priv.s11.title': 'お問い合わせ',
   'priv.s11.cardH': 'プライバシーについてご質問がありますか？',
   'priv.s11.cardP': 'ご質問には個別に丁寧にお答えいたします。',
-  'priv.footer': '本プライバシーポリシーは、アプリの実際の機能に基づき誠実に作成されたものですが、個別の法的助言に代わるものではありません。法的な懸念がある場合――例えば追加で必要となる法的表記（インプリント）についてなど――弁護士またはデータ保護責任者による確認を受けることをお勧めします。',
+  'priv.footer': '本プライバシーポリシーは、アプリの実際の機能に基づき誠実に作成されたものですが、個別の法的助言に代わるものではありません。法的な懸念がある場合、弁護士またはデータ保護責任者による確認を受けることをお勧めします。',
 },
 /* =========================================================== SVENSKA */
 sv: {
@@ -5973,7 +5973,7 @@ sv: {
   'gloss.t10': 'Total vikt',
   'gloss.d10': 'Summan av reps × vikt för alla räknade set i ett pass.',
   'footer.tagline': 'Träningsdagboken för styrkesport. För Android på Google Play.',
-  'footer.privacy': 'Integritetspolicy',
+  'footer.privacy': 'Integritetspolicy', 'footer.imprint': 'Utgivaruppgifter',
   'footer.playMain': 'Hämta den på Google Play',
   'footer.playSub': 'Concept Coach',
   'chart.legend.ok': 'Mål uppnått',
@@ -6040,7 +6040,7 @@ sv: {
   'priv.s1.title': 'Personuppgiftsansvarig',
   'priv.s1.intro': 'Personuppgiftsansvarig för databehandlingen enligt den allmänna dataskyddsförordningen (GDPR) är:',
   'priv.s1.boxHtml': '<strong>Concept Coach</strong><br>Kontakt för integritetsfrågor: <a href="mailto:miggel.schumacher@gmail.com">miggel.schumacher@gmail.com</a>',
-  'priv.s1.note': 'Concept Coach är ett projekt av en oberoende utvecklare. Ett separat juridiskt meddelande (impressum) kan dessutom krävas, oberoende av denna integritetspolicy.',
+  'priv.s1.note': 'Uppgifter om leverantören: <a href="impressum.html">Utgivaruppgifter</a>.',
   'priv.s2.title': 'Träningsdata – stannar på din enhet',
   'priv.s2.p1': 'Concept Coach lagrar allt du skapar i appen – träningsplaner, pass, set, repetitioner, vikter, uppskattade en-repetitionsmax-värden, övningar och din hantel-/skivutrustning – uteslutande på enheten i en lokal databas (IndexedDB) inuti appen.',
   'priv.s2.boxHead': 'Tränings-, plan- och utrustningsdata',
@@ -6093,7 +6093,7 @@ sv: {
   'priv.s11.title': 'Kontakt',
   'priv.s11.cardH': 'Frågor om integritet?',
   'priv.s11.cardP': 'Vi svarar gärna dig personligen.',
-  'priv.footer': 'Denna integritetspolicy har upprättats i god tro utifrån appens faktiska funktionalitet men ersätter inte individuell juridisk rådgivning. Om du har juridiska frågor – till exempel om ett eventuellt ytterligare krävt juridiskt meddelande (impressum) – rekommenderar vi att du låter en jurist eller ett dataskyddsombud granska det.',
+  'priv.footer': 'Denna integritetspolicy har upprättats i god tro utifrån appens faktiska funktionalitet men ersätter inte individuell juridisk rådgivning. Om du har juridiska frågor rekommenderar vi att du låter en jurist eller ett dataskyddsombud granska det.',
 },
 /* =========================================================== TURKCE */
 tr: {
@@ -6417,7 +6417,7 @@ tr: {
   'gloss.t10': 'Toplam ağırlık',
   'gloss.d10': 'Bir seanstaki sayılan tüm setler için tekrar × ağırlık toplamı.',
   'footer.tagline': "Güç sporları için antrenman günlüğü. Google Play'de Android için.",
-  'footer.privacy': 'Gizlilik Politikası',
+  'footer.privacy': 'Gizlilik Politikası', 'footer.imprint': 'Künye',
   'footer.playMain': "Google Play'den indirin",
   'footer.playSub': 'Concept Coach',
   'chart.legend.ok': 'Hedef tutturuldu',
@@ -6484,7 +6484,7 @@ tr: {
   'priv.s1.title': 'Veri sorumlusu',
   'priv.s1.intro': 'Genel Veri Koruma Tüzüğü (GDPR) kapsamında veri işlemeden sorumlu veri sorumlusu:',
   'priv.s1.boxHtml': '<strong>Concept Coach</strong><br>Gizlilikle ilgili sorular için iletişim: <a href="mailto:miggel.schumacher@gmail.com">miggel.schumacher@gmail.com</a>',
-  'priv.s1.note': 'Concept Coach, bağımsız bir geliştirici projesidir. Bu gizlilik politikasından bağımsız olarak ayrıca bir yasal bildirim (imprint) gerekebilir.',
+  'priv.s1.note': 'Sağlayıcı bilgileri: <a href="impressum.html">Künye</a>.',
   'priv.s2.title': 'Antrenman verileri – cihazınızda kalır',
   'priv.s2.p1': 'Concept Coach, uygulamada oluşturduğunuz her şeyi – antrenman planları, seanslar, setler, tekrarlar, ağırlıklar, tahmini tek tekrar maksimumu değerleri, egzersizler ve dambıl/disk ekipmanınızı – yalnızca uygulama içindeki yerel bir veritabanında (IndexedDB) cihaz üzerinde saklar.',
   'priv.s2.boxHead': 'Antrenman, plan ve ekipman verileri',
@@ -6537,7 +6537,7 @@ tr: {
   'priv.s11.title': 'İletişim',
   'priv.s11.cardH': 'Gizlilikle ilgili sorularınız mı var?',
   'priv.s11.cardP': 'Sizi kişisel olarak yanıtlamaktan memnuniyet duyarız.',
-  'priv.footer': 'Bu gizlilik politikası, uygulamanın fiili işlevselliğine dayanılarak iyi niyetle hazırlanmıştır ancak bireysel hukuki danışmanlığın yerini tutmaz. Hukuki endişeleriniz varsa – örneğin ek olarak gerekli bir yasal bildirim (imprint) hakkında – bir avukat veya veri koruma görevlisi tarafından incelenmesini öneririz.',
+  'priv.footer': 'Bu gizlilik politikası, uygulamanın fiili işlevselliğine dayanılarak iyi niyetle hazırlanmıştır ancak bireysel hukuki danışmanlığın yerini tutmaz. Hukuki endişeleriniz varsa, bir avukat veya veri koruma görevlisi tarafından incelenmesini öneririz.',
 },
 /* =========================================================== SUOMI */
 fi: {
@@ -6861,7 +6861,7 @@ fi: {
   'gloss.t10': 'Kokonaispaino',
   'gloss.d10': 'Toistojen × painon summa kaikille lasketuille sarjoille harjoituksessa.',
   'footer.tagline': 'Harjoituspäiväkirja voimalajeille. Androidille Google Playssa.',
-  'footer.privacy': 'Tietosuojakäytäntö',
+  'footer.privacy': 'Tietosuojakäytäntö', 'footer.imprint': 'Julkaisutiedot',
   'footer.playMain': 'Lataa Google Playsta',
   'footer.playSub': 'Concept Coach',
   'chart.legend.ok': 'Tavoite saavutettu',
@@ -6928,7 +6928,7 @@ fi: {
   'priv.s1.title': 'Rekisterinpitäjä',
   'priv.s1.intro': 'Yleisen tietosuoja-asetuksen (GDPR) mukaisesta tietojenkäsittelystä vastaava rekisterinpitäjä on:',
   'priv.s1.boxHtml': '<strong>Concept Coach</strong><br>Yhteystiedot tietosuojaan liittyviin tiedusteluihin: <a href="mailto:miggel.schumacher@gmail.com">miggel.schumacher@gmail.com</a>',
-  'priv.s1.note': 'Concept Coach on itsenäisen kehittäjän projekti. Erillinen oikeudellinen ilmoitus (impressum) saatetaan tarvita lisäksi, tästä tietosuojakäytännöstä riippumatta.',
+  'priv.s1.note': 'Palveluntarjoajan tiedot: <a href="impressum.html">Julkaisutiedot</a>.',
   'priv.s2.title': 'Harjoitusdata – pysyy laitteellasi',
   'priv.s2.p1': 'Concept Coach tallentaa kaiken, mitä luot sovelluksessa – harjoitusohjelmat, harjoitukset, sarjat, toistot, painot, arvioidut yhden toiston maksimiarvot, liikkeet sekä käsipaino-/levyvarusteesi – yksinomaan laitteella paikalliseen tietokantaan (IndexedDB) sovelluksen sisällä.',
   'priv.s2.boxHead': 'Harjoitus-, ohjelma- ja varustedata',
@@ -6981,7 +6981,7 @@ fi: {
   'priv.s11.title': 'Yhteystiedot',
   'priv.s11.cardH': 'Kysymyksiä tietosuojasta?',
   'priv.s11.cardP': 'Vastaamme mielellämme sinulle henkilökohtaisesti.',
-  'priv.footer': 'Tämä tietosuojakäytäntö on laadittu vilpittömässä mielessä sovelluksen todellisen toiminnallisuuden perusteella, mutta se ei korvaa yksilöllistä oikeudellista neuvontaa. Jos sinulla on oikeudellisia huolenaiheita – esimerkiksi mahdollisesti lisäksi vaadittavasta oikeudellisesta ilmoituksesta (impressum) – suosittelemme sen tarkistuttamista lakimiehellä tai tietosuojavastaavalla.',
+  'priv.footer': 'Tämä tietosuojakäytäntö on laadittu vilpittömässä mielessä sovelluksen todellisen toiminnallisuuden perusteella, mutta se ei korvaa yksilöllistä oikeudellista neuvontaa. Jos sinulla on oikeudellisia huolenaiheita, suosittelemme sen tarkistuttamista lakimiehellä tai tietosuojavastaavalla.',
 },
 /* =========================================================== ELLINIKA */
 el: {
@@ -7318,7 +7318,7 @@ el: {
   'gloss.d10': 'Το άθροισμα επαναλήψεις × βάρος για όλα τα μετρημένα σετ σε μια προπόνηση.',
 
   'footer.tagline': 'Το ημερολόγιο προπόνησης για αθλήματα δύναμης. Για Android στο Google Play.',
-  'footer.privacy': 'Πολιτική Απορρήτου',
+  'footer.privacy': 'Πολιτική Απορρήτου', 'footer.imprint': 'Νομική σημείωση',
   'footer.playMain': 'Κατέβασέ το από το Google Play',
   'footer.playSub': 'Concept Coach',
 
@@ -7387,7 +7387,7 @@ el: {
   'priv.s1.title': 'Υπεύθυνος επεξεργασίας δεδομένων',
   'priv.s1.intro': 'Ο υπεύθυνος επεξεργασίας δεδομένων σύμφωνα με τον Γενικό Κανονισμό Προστασίας Δεδομένων (GDPR) είναι:',
   'priv.s1.boxHtml': '<strong>Concept Coach</strong><br>Επικοινωνία για ζητήματα απορρήτου: <a href="mailto:miggel.schumacher@gmail.com">miggel.schumacher@gmail.com</a>',
-  'priv.s1.note': 'Το Concept Coach είναι ένα έργο ανεξάρτητου προγραμματιστή. Ενδέχεται να απαιτείται επιπλέον ξεχωριστή νομική σημείωση (impressum), ανεξάρτητα από αυτήν την πολιτική απορρήτου.',
+  'priv.s1.note': 'Τα στοιχεία του παρόχου βρίσκονται στη σελίδα <a href="impressum.html">Νομική σημείωση</a>.',
   'priv.s2.title': 'Δεδομένα προπόνησης – παραμένουν στη συσκευή σας',
   'priv.s2.p1': 'Το Concept Coach αποθηκεύει όλα όσα δημιουργείτε μέσα στην εφαρμογή – πλάνα προπόνησης, προπονήσεις, σετ, επαναλήψεις, βάρη, εκτιμώμενες τιμές μέγιστου μιας επανάληψης, ασκήσεις, και τον εξοπλισμό σας σε αλτήρες/δίσκους – αποκλειστικά στη συσκευή, σε μια τοπική βάση δεδομένων (IndexedDB) μέσα στην εφαρμογή.',
   'priv.s2.boxHead': 'Δεδομένα προπόνησης, πλάνων και εξοπλισμού',
@@ -7440,7 +7440,7 @@ el: {
   'priv.s11.title': 'Επικοινωνία',
   'priv.s11.cardH': 'Ερωτήσεις σχετικά με το απόρρητο;',
   'priv.s11.cardP': 'Χαιρόμαστε να σας απαντήσουμε προσωπικά.',
-  'priv.footer': 'Αυτή η πολιτική απορρήτου συντάχθηκε με καλή πίστη με βάση την πραγματική λειτουργικότητα της εφαρμογής, αλλά δεν υποκαθιστά εξατομικευμένη νομική συμβουλή. Αν έχετε νομικές ανησυχίες – για παράδειγμα σχετικά με μια τυχόν επιπλέον απαιτούμενη νομική σημείωση (impressum) – συνιστούμε να ελεγχθεί από δικηγόρο ή υπεύθυνο προστασίας δεδομένων.',
+  'priv.footer': 'Αυτή η πολιτική απορρήτου συντάχθηκε με καλή πίστη με βάση την πραγματική λειτουργικότητα της εφαρμογής, αλλά δεν υποκαθιστά εξατομικευμένη νομική συμβουλή. Αν έχετε νομικές ανησυχίες, συνιστούμε να ελεγχθεί από δικηγόρο ή υπεύθυνο προστασίας δεδομένων.',
 }
 
 };
