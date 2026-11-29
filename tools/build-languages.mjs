@@ -131,7 +131,8 @@ for (const l of langs.filter((x) => x !== SOURCE)) {
   once('<meta property="og:image:alt" content="Concept Coach: Jeder Satz zählt. Jedes Kilo auch.">', '<meta property="og:image:alt" content="Concept Coach">');
   html = html.replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/, (m, a, json, b) =>
     a + JSON.stringify({ ...JSON.parse(json), description, url: urlOf(l), inLanguage: l }) + b);
-  once('href="531-rechner/"', 'href="531-calculator/"');
+  once('href="531-rechner/"', 'href="531-calculator/"'); // checks that it is there ...
+  html = html.replaceAll('href="531-rechner/"', 'href="531-calculator/"'); // ... and takes the other places along
   // The pages lie one folder down.
   html = outsideCode(html, (part) => outsource(part).replace(/(\s(?:href|src))="(?!https?:|mailto:|tel:|data:|#|\.\.\/|\/)([^"]+)"/g, '$1="../$2"'));
   html = html.replace('<link rel="stylesheet" href="fonts/fonts.css">', '<link rel="stylesheet" href="../fonts/fonts.css">').replace('<script src="i18n.js"></script>', '<script src="../i18n.js"></script>');
