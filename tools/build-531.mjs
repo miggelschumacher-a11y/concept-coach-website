@@ -86,7 +86,7 @@ const PAGES = {
 <li><strong>Bis zum Muskelversagen im letzten Satz.</strong> Höre auf, wenn die Technik leidet.</li>
 <li><strong>Die leichte Woche auslassen.</strong> Sie gehört zum Plan.</li></ul>
 <h2>5/3/1 in der App trainieren</h2>
-<p>Concept Coach enthält den Plan als Vorlage. Du trägst nur dein 1RM ein, die App rechnet die Sätze wie dieser Rechner mit einem Trainingsmax von 90 % davon (ab Version 1.0.43).</p>
+<p>Concept Coach enthält den Plan als Vorlage und rechnet die Sätze aus deinem 1RM. Für dieselben Gewichte wie hier stelle in der Config die <strong>Berechnungsbasis</strong> auf 90 % (ab Version 1.0.43). Sie gilt für alle prozentbasierten Übungen.</p>
 <p><a class="play" href="${PLAY}" target="_blank" rel="noopener">Concept Coach bei Google Play</a></p>
 <p class="note">Trainiere mit sauberer Technik und sichere schwere Sätze ab. Der Rechner ersetzt keine Trainings- oder medizinische Beratung. „5/3/1“ ist eine Methode von Jim Wendler. Concept Coach ist eine unabhängige Umsetzung und steht in keiner Verbindung zu ihm.</p>`;
     },
@@ -117,7 +117,7 @@ const PAGES = {
 <li><strong>Going to failure on the last set.</strong> Stop when your technique suffers.</li>
 <li><strong>Skipping the light week.</strong> It is part of the programme.</li></ul>
 <h2>Train 5/3/1 in the app</h2>
-<p>Concept Coach includes the plan as a template. You only enter your 1RM, and like this calculator the app computes the sets from a training max of 90 % of it (from version 1.0.43).</p>
+<p>Concept Coach includes the plan as a template and calculates the sets from your 1RM. To get the same weights as here, set the <strong>calculation basis</strong> in Config to 90 % (from version 1.0.43). It applies to all percentage-based exercises.</p>
 <p><a class="play" href="${PLAY}" target="_blank" rel="noopener">Concept Coach on Google Play</a></p>
 <p class="note">Train with good technique and use safeties on heavy sets. The calculator is no substitute for coaching or medical advice. 5/3/1 is a method by Jim Wendler. Concept Coach is an independent implementation and is not affiliated with him.</p>`;
     },
