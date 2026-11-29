@@ -2,6 +2,29 @@
 <title>Concept Coach – Krafttraining-App mit 5/3/1, 5x5 und GZCLP</title>
 <meta name="description" content="Trainingstagebuch für Kraftsport auf Android: Sätze protokollieren, Gewichte automatisch steigern und mit 12 Plänen wie 5/3/1, 5x5 und GZCLP trainieren.">
 <link rel="canonical" href="https://miggelschumacher-a11y.github.io/concept-coach-website/">
+<!-- language:start (built by tools/build-languages.mjs) -->
+<script>window.CC_PAGE_LANG='de';window.CC_ROOT='./';</script>
+<link rel="alternate" hreflang="de" href="https://miggelschumacher-a11y.github.io/concept-coach-website/">
+<link rel="alternate" hreflang="en" href="https://miggelschumacher-a11y.github.io/concept-coach-website/en/">
+<link rel="alternate" hreflang="es" href="https://miggelschumacher-a11y.github.io/concept-coach-website/es/">
+<link rel="alternate" hreflang="pt" href="https://miggelschumacher-a11y.github.io/concept-coach-website/pt/">
+<link rel="alternate" hreflang="it" href="https://miggelschumacher-a11y.github.io/concept-coach-website/it/">
+<link rel="alternate" hreflang="nl" href="https://miggelschumacher-a11y.github.io/concept-coach-website/nl/">
+<link rel="alternate" hreflang="pl" href="https://miggelschumacher-a11y.github.io/concept-coach-website/pl/">
+<link rel="alternate" hreflang="ru" href="https://miggelschumacher-a11y.github.io/concept-coach-website/ru/">
+<link rel="alternate" hreflang="hu" href="https://miggelschumacher-a11y.github.io/concept-coach-website/hu/">
+<link rel="alternate" hreflang="da" href="https://miggelschumacher-a11y.github.io/concept-coach-website/da/">
+<link rel="alternate" hreflang="no" href="https://miggelschumacher-a11y.github.io/concept-coach-website/no/">
+<link rel="alternate" hreflang="sv" href="https://miggelschumacher-a11y.github.io/concept-coach-website/sv/">
+<link rel="alternate" hreflang="fi" href="https://miggelschumacher-a11y.github.io/concept-coach-website/fi/">
+<link rel="alternate" hreflang="cs" href="https://miggelschumacher-a11y.github.io/concept-coach-website/cs/">
+<link rel="alternate" hreflang="tr" href="https://miggelschumacher-a11y.github.io/concept-coach-website/tr/">
+<link rel="alternate" hreflang="ar" href="https://miggelschumacher-a11y.github.io/concept-coach-website/ar/">
+<link rel="alternate" hreflang="zh" href="https://miggelschumacher-a11y.github.io/concept-coach-website/zh/">
+<link rel="alternate" hreflang="ja" href="https://miggelschumacher-a11y.github.io/concept-coach-website/ja/">
+<link rel="alternate" hreflang="el" href="https://miggelschumacher-a11y.github.io/concept-coach-website/el/">
+<link rel="alternate" hreflang="x-default" href="https://miggelschumacher-a11y.github.io/concept-coach-website/en/">
+<!-- language:end -->
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <meta property="og:type" content="website">
@@ -540,8 +563,8 @@
           <span class="calc-label" data-i18n="calc.equipmentLabel">Ausrüstung</span>
           <div class="seg">
             <label><input type="radio" name="calc-eq" value="20" checked><span data-i18n="calc.eqBar20">Langhantel 20 kg</span></label>
-            <label><input type="radio" name="calc-eq" value="15"><span data-i18n="calc.eqBar15">Frauenhantel 15 kg</span></label>
-            <label><input type="radio" name="calc-eq" value="0"><span data-i18n="calc.eqBarNone">Ohne Hantel</span></label>
+            <label><input type="radio" name="calc-eq" value="15"><span data-i18n="calc.eqBar15">Frauen-Langhantel 15 kg</span></label>
+            <label><input type="radio" name="calc-eq" value="0"><span data-i18n="calc.eqBarNone">Ohne Stange</span></label>
           </div>
         </div>
         <svg class="bar-svg" id="calc-bar-svg" viewBox="0 0 200 110" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
@@ -562,7 +585,7 @@
           <p class="sum" id="calc-sum"></p>
           <p class="remainder" id="calc-remainder" hidden></p>
         </div>
-        <p class="calc-note" data-i18n="calc.note">Beispiel-Inventar in diesem Rechner: je 4 Scheiben à 25 / 20 kg und 2 à 15 / 5 kg. In der App rechnet CoCo mit deinen eigenen Hanteln und Scheiben – Farbe und Höhe der Scheiben im Diagramm richten sich nach ihrem Gewicht.</p>
+        <p class="calc-note" data-i18n="calc.note">Beispiel-Inventar in diesem Rechner: mehrere Scheiben in den gängigen Größen (25 / 20 / 15 / 10 / 5 / 2,5 / 1,25 / 0,5 kg). In der App rechnet CoCo mit deinen eigenen Hanteln und Scheiben – Farbe und Höhe der Scheiben im Diagramm richten sich nach ihrem Gewicht.</p>
       </div>
     </div>
 
@@ -1598,10 +1621,19 @@
     orm();
     renderCalc();
     if (langSelect.value !== lang) langSelect.value = lang;
-    try { localStorage.setItem('cc_lang', lang); } catch (e) {}
   }
 
-  langSelect.addEventListener('change', function () { applyI18n(langSelect.value); });
+  // Every language has its own address (see tools/build-languages.mjs): a page
+  // shows its language, and choosing another one goes to that page. The choice
+  // is kept for the privacy policy, which follows it.
+  var pageLang = window.CC_PAGE_LANG || 'de';
+  function pageOf(l) { return (window.CC_ROOT || './') + (l === 'de' ? '' : l + '/'); }
+  function remember(l) { try { localStorage.setItem('cc_lang', l); } catch (e) {} }
+
+  langSelect.addEventListener('change', function () {
+    remember(langSelect.value);
+    location.href = pageOf(langSelect.value) + location.hash;
+  });
 
   function detectLang() {
     try {
@@ -1616,7 +1648,21 @@
     return 'en';
   }
 
-  applyI18n(detectLang());
+  var preferred = detectLang();
+  applyI18n(pageLang);
+  if (pageLang !== 'de') remember(pageLang);
+
+  // The German start page offers visitors with another language theirs, without
+  // sending anyone away unasked.
+  if (pageLang === 'de' && preferred !== 'de') {
+    var offer = document.createElement('a');
+    offer.id = 'langOffer';
+    offer.href = pageOf(preferred);
+    offer.lang = preferred;
+    offer.textContent = window.CC_LANG_NAMES[preferred] + ' →';
+    offer.style.cssText = 'position:fixed;right:16px;bottom:16px;z-index:50;padding:10px 18px;border-radius:999px;background:#141820;color:#fff;font-weight:600;text-decoration:none;box-shadow:0 4px 16px rgba(0,0,0,.35)';
+    document.body.appendChild(offer);
+  }
 })();
 </script>
 

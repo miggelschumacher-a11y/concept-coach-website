@@ -601,7 +601,10 @@
     });
     if (langSelect.value !== lang) langSelect.value = lang;
     try { localStorage.setItem('cc_lang', lang); } catch (e) {}
+    // Back to the start page in the same language: each has its own address.
+    if (homeLink) homeLink.setAttribute('href', lang === 'de' ? './' : lang + '/');
   }
+  var homeLink = document.querySelector('a[href="index.html"]');
 
   langSelect.addEventListener('change', function () { applyI18n(langSelect.value); });
 
