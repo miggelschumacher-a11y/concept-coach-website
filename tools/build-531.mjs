@@ -77,6 +77,7 @@ const PAGES = {
       return `<h2>So funktioniert 5/3/1</h2>
 <p>5/3/1 ist ein Kraftprogramm von Jim Wendler. Ein Zyklus dauert vier Wochen: drei Wochen mit steigendem Gewicht und eine leichte Woche zur Erholung. Trainiert werden vier Hauptübungen, meist eine pro Trainingstag.</p>
 <p>Gerechnet wird nicht mit dem echten Maximum, sondern mit dem <strong>Trainingsmax</strong>. Üblich sind 90 % des 1RM, manche starten mit 85 %. So bleibt in den ersten Zyklen Luft nach oben.</p>
+<p>Die Tabellen zeigen die <strong>Arbeitssätze</strong>. Davor wärmst du dich auf, üblich sind 40, 50 und 60 % des Trainingsmax mit 5, 5 und 3 Wiederholungen. In der leichten Woche entfällt das meist, weil ihre Sätze selbst so leicht sind.</p>
 <h2>Rechenbeispiel</h2>
 <p>1RM beim Bankdrücken: 100 kg. Trainingsmax: 90 kg. In Woche 1 sind es 65, 75 und 85 % davon, gerundet auf 2,5 kg: <strong>${a} kg × 5, ${b} kg × 5 und ${c} kg × 5+</strong>.</p>
 <h2>Nach den vier Wochen</h2>
@@ -108,6 +109,7 @@ const PAGES = {
       return `<h2>How 5/3/1 works</h2>
 <p>5/3/1 is a strength programme by Jim Wendler. One cycle takes four weeks: three weeks of increasing weight and one light week to recover. There are four main lifts, usually one per training day.</p>
 <p>The percentages are not taken from your true maximum but from a <strong>training max</strong>. 90 % of your 1RM is common, some start at 85 %. That leaves room to grow during the first cycles.</p>
+<p>The tables show the <strong>working sets</strong>. Warm up before them: 40, 50 and 60 % of the training max for 5, 5 and 3 reps are common. In the light week this is usually skipped, because its sets are that light themselves.</p>
 <h2>Worked example</h2>
 <p>Bench press 1RM: 100 kg. Training max: 90 kg. Week 1 uses 65, 75 and 85 % of it, rounded to 2.5 kg: <strong>${a} kg × 5, ${b} kg × 5 and ${c} kg × 5+</strong>.</p>
 <h2>After the four weeks</h2>
