@@ -246,7 +246,7 @@ de: {
   'gloss.t10': 'Gesamtgewicht', 'gloss.d10': 'Summe aus Wiederholungen × Gewicht aller gezählten Sätze einer Einheit.',
 
   'footer.tagline': 'Das Trainingstagebuch für Kraftsport. Für Android bei Google Play.',
-  'footer.privacy': 'Datenschutzerklärung', 'footer.imprint': 'Impressum', 'footer.playMain': 'Bei Google Play laden', 'footer.playSub': 'Concept Coach',
+  'footer.privacy': 'Datenschutzerklärung', 'footer.imprint': 'Impressum', 'footer.calc531': '5/3/1-Rechner', 'footer.playMain': 'Bei Google Play laden', 'footer.playSub': 'Concept Coach',
 
   'chart.legend.ok': 'Ziel erreicht', 'chart.legend.miss': 'Ziel verfehlt',
   'chart.legend.set': 'Satz', 'chart.legend.amrap': 'AMRAP-Satz', 'chart.legend.deload': 'Deload-Woche',
@@ -580,7 +580,7 @@ en: {
   'gloss.t10': 'Total weight', 'gloss.d10': 'The sum of reps × weight for all counted sets in a session.',
 
   'footer.tagline': 'The training log for strength sports. For Android on Google Play.',
-  'footer.privacy': 'Privacy Policy', 'footer.imprint': 'Legal notice', 'footer.playMain': 'Get it on Google Play', 'footer.playSub': 'Concept Coach',
+  'footer.privacy': 'Privacy Policy', 'footer.imprint': 'Legal notice', 'footer.calc531': '5/3/1 calculator', 'footer.playMain': 'Get it on Google Play', 'footer.playSub': 'Concept Coach',
 
   'chart.legend.ok': 'Target hit', 'chart.legend.miss': 'Target missed',
   'chart.legend.set': 'Set', 'chart.legend.amrap': 'AMRAP set', 'chart.legend.deload': 'Deload week',
@@ -915,7 +915,7 @@ es: {
   'gloss.t10': 'Peso total', 'gloss.d10': 'Suma de repeticiones × peso de todas las series contadas de una sesión.',
 
   'footer.tagline': 'El diario de entrenamiento de fuerza. Para Android en Google Play.',
-  'footer.privacy': 'Política de privacidad', 'footer.imprint': 'Aviso legal', 'footer.playMain': 'Consíguela en Google Play', 'footer.playSub': 'Concept Coach',
+  'footer.privacy': 'Política de privacidad', 'footer.imprint': 'Aviso legal', 'footer.calc531': 'Calculadora 5/3/1 (English)', 'footer.playMain': 'Consíguela en Google Play', 'footer.playSub': 'Concept Coach',
 
   'chart.legend.ok': 'Objetivo cumplido', 'chart.legend.miss': 'Objetivo fallado',
   'chart.legend.set': 'Serie', 'chart.legend.amrap': 'Serie AMRAP', 'chart.legend.deload': 'Semana de deload',
@@ -1247,7 +1247,7 @@ pt: {
   'gloss.t10': 'Peso total', 'gloss.d10': 'Soma de repetições × peso de todas as séries contadas de uma sessão.',
 
   'footer.tagline': 'O diário de treino de força. Para Android no Google Play.',
-  'footer.privacy': 'Política de Privacidade', 'footer.imprint': 'Aviso legal', 'footer.playMain': 'Obter no Google Play', 'footer.playSub': 'Concept Coach',
+  'footer.privacy': 'Política de Privacidade', 'footer.imprint': 'Aviso legal', 'footer.calc531': 'Calculadora 5/3/1 (English)', 'footer.playMain': 'Obter no Google Play', 'footer.playSub': 'Concept Coach',
 
   'chart.legend.ok': 'Objetivo atingido', 'chart.legend.miss': 'Objetivo falhado',
   'chart.legend.set': 'Série', 'chart.legend.amrap': 'Série AMRAP', 'chart.legend.deload': 'Semana de deload',
@@ -1579,7 +1579,7 @@ it: {
   'gloss.t10': 'Peso totale', 'gloss.d10': 'Somma di ripetizioni × peso di tutte le serie contate in una sessione.',
 
   'footer.tagline': 'Il diario di allenamento per la forza. Per Android su Google Play.',
-  'footer.privacy': 'Informativa sulla privacy', 'footer.imprint': 'Note legali', 'footer.playMain': 'Scaricala su Google Play', 'footer.playSub': 'Concept Coach',
+  'footer.privacy': 'Informativa sulla privacy', 'footer.imprint': 'Note legali', 'footer.calc531': 'Calcolatore 5/3/1 (English)', 'footer.playMain': 'Scaricala su Google Play', 'footer.playSub': 'Concept Coach',
 
   'chart.legend.ok': 'Obiettivo raggiunto', 'chart.legend.miss': 'Obiettivo mancato',
   'chart.legend.set': 'Serie', 'chart.legend.amrap': 'Serie AMRAP', 'chart.legend.deload': 'Settimana di deload',
@@ -1911,7 +1911,7 @@ nl: {
   'gloss.t10': 'Totaalgewicht', 'gloss.d10': 'Som van herhalingen × gewicht van alle geteld sets van een sessie.',
 
   'footer.tagline': 'Het trainingsdagboek voor krachtsport. Voor Android op Google Play.',
-  'footer.privacy': 'Privacybeleid', 'footer.imprint': 'Colofon', 'footer.playMain': 'Op Google Play', 'footer.playSub': 'Concept Coach',
+  'footer.privacy': 'Privacybeleid', 'footer.imprint': 'Colofon', 'footer.calc531': '5/3/1-calculator (English)', 'footer.playMain': 'Op Google Play', 'footer.playSub': 'Concept Coach',
 
   'chart.legend.ok': 'Doel gehaald', 'chart.legend.miss': 'Doel gemist',
   'chart.legend.set': 'Set', 'chart.legend.amrap': 'AMRAP-set', 'chart.legend.deload': 'Deload-week',
@@ -2243,7 +2243,7 @@ pl: {
   'gloss.t10': 'Łączny ciężar', 'gloss.d10': 'Suma powtórzeń × ciężar wszystkich policzonych serii sesji.',
 
   'footer.tagline': 'Dziennik treningowy sportów siłowych. Na Androida w Google Play.',
-  'footer.privacy': 'Polityka prywatności', 'footer.imprint': 'Nota prawna', 'footer.playMain': 'Pobierz z Google Play', 'footer.playSub': 'Concept Coach',
+  'footer.privacy': 'Polityka prywatności', 'footer.imprint': 'Nota prawna', 'footer.calc531': 'Kalkulator 5/3/1 (English)', 'footer.playMain': 'Pobierz z Google Play', 'footer.playSub': 'Concept Coach',
 
   'chart.legend.ok': 'Cel osiągnięty', 'chart.legend.miss': 'Cel nieosiągnięty',
   'chart.legend.set': 'Seria', 'chart.legend.amrap': 'Seria AMRAP', 'chart.legend.deload': 'Tydzień deloadu',
@@ -2575,7 +2575,7 @@ ru: {
   'gloss.t10': 'Общий тоннаж', 'gloss.d10': 'Сумма повторений × вес всех засчитанных подходов тренировки.',
 
   'footer.tagline': 'Дневник силовых тренировок. Для Android в Google Play.',
-  'footer.privacy': 'Политика конфиденциальности', 'footer.imprint': 'Выходные данные', 'footer.playMain': 'Скачать в Google Play', 'footer.playSub': 'Concept Coach',
+  'footer.privacy': 'Политика конфиденциальности', 'footer.imprint': 'Выходные данные', 'footer.calc531': 'Калькулятор 5/3/1 (English)', 'footer.playMain': 'Скачать в Google Play', 'footer.playSub': 'Concept Coach',
 
   'chart.legend.ok': 'Цель достигнута', 'chart.legend.miss': 'Цель не достигнута',
   'chart.legend.set': 'Подход', 'chart.legend.amrap': 'Подход AMRAP', 'chart.legend.deload': 'Неделя делоада',
@@ -2907,7 +2907,7 @@ hu: {
   'gloss.t10': 'Össztömeg', 'gloss.d10': 'Egy edzés összes számított szettjének ismétlés × súly összege.',
 
   'footer.tagline': 'Az erősportos edzésnapló. Androidra, a Google Playen.',
-  'footer.privacy': 'Adatvédelmi szabályzat', 'footer.imprint': 'Impresszum', 'footer.playMain': 'Szerezd meg a Google Play-en', 'footer.playSub': 'Concept Coach',
+  'footer.privacy': 'Adatvédelmi szabályzat', 'footer.imprint': 'Impresszum', 'footer.calc531': '5/3/1 kalkulátor (English)', 'footer.playMain': 'Szerezd meg a Google Play-en', 'footer.playSub': 'Concept Coach',
 
   'chart.legend.ok': 'Cél teljesítve', 'chart.legend.miss': 'Cél elmulasztva',
   'chart.legend.set': 'Szett', 'chart.legend.amrap': 'AMRAP-szett', 'chart.legend.deload': 'Deload hét',
@@ -3321,7 +3321,7 @@ da: {
   'gloss.t10': 'Total vægt',
   'gloss.d10': 'Summen af reps × vægt for alle talte sæt i en session.',
   'footer.tagline': 'Træningsloggen til styrkesport. Til Android på Google Play.',
-  'footer.privacy': 'Privatlivspolitik', 'footer.imprint': 'Kolofon',
+  'footer.privacy': 'Privatlivspolitik', 'footer.imprint': 'Kolofon', 'footer.calc531': '5/3/1-beregner (English)',
   'footer.playMain': 'Hent den på Google Play',
   'footer.playSub': 'Concept Coach',
   'chart.legend.ok': 'Mål ramt',
@@ -3768,7 +3768,7 @@ zh: {
   'gloss.t10': '总重量',
   'gloss.d10': '一次训练单元中所有计入组数的次数 × 重量总和。',
   'footer.tagline': '力量运动训练日志。Android 版，登陆 Google Play。',
-  'footer.privacy': '隐私政策', 'footer.imprint': '法律声明',
+  'footer.privacy': '隐私政策', 'footer.imprint': '法律声明', 'footer.calc531': '5/3/1 计算器 (English)',
   'footer.playMain': '前往 Google Play 下载',
   'footer.playSub': 'Concept Coach',
   'chart.legend.ok': '达成目标',
@@ -4215,7 +4215,7 @@ no: {
   'gloss.t10': 'Total vekt',
   'gloss.d10': 'Summen av reps × vekt for alle tellende sett i en økt.',
   'footer.tagline': 'Treningsloggen for styrkeidrett. For Android på Google Play.',
-  'footer.privacy': 'Personvernerklæring', 'footer.imprint': 'Kolofon',
+  'footer.privacy': 'Personvernerklæring', 'footer.imprint': 'Kolofon', 'footer.calc531': '5/3/1-kalkulator (English)',
   'footer.playMain': 'Last ned på Google Play',
   'footer.playSub': 'Concept Coach',
   'chart.legend.ok': 'Mål nådd',
@@ -4662,7 +4662,7 @@ cs: {
   'gloss.t10': 'Celková váha',
   'gloss.d10': 'Součet opakování × váha za všechny počítané série v tréninku.',
   'footer.tagline': 'Tréninkový deník pro silové sporty. Pro Android na Google Play.',
-  'footer.privacy': 'Zásady ochrany osobních údajů', 'footer.imprint': 'Tiráž',
+  'footer.privacy': 'Zásady ochrany osobních údajů', 'footer.imprint': 'Tiráž', 'footer.calc531': 'Kalkulačka 5/3/1 (English)',
   'footer.playMain': 'Stáhnout na Google Play',
   'footer.playSub': 'Concept Coach',
   'chart.legend.ok': 'Cíl splněn',
@@ -5122,7 +5122,7 @@ ar: {
   'gloss.d10': 'مجموع التكرارات × الوزن لجميع المجموعات المحتسبة في الجلسة.',
 
   'footer.tagline': 'سجل التدريب لرياضات القوة. لأجهزة Android عبر Google Play.',
-  'footer.privacy': 'سياسة الخصوصية', 'footer.imprint': 'البيانات القانونية',
+  'footer.privacy': 'سياسة الخصوصية', 'footer.imprint': 'البيانات القانونية', 'footer.calc531': 'حاسبة 5/3/1 (English)',
   'footer.playMain': 'حمّله من Google Play',
   'footer.playSub': 'Concept Coach',
 
@@ -5571,7 +5571,7 @@ ja: {
   'gloss.t10': '総重量',
   'gloss.d10': 'セッション内でカウントされたすべてのセットの、レップ数×重量の合計です。',
   'footer.tagline': 'ストレングストレーニングのためのトレーニングログ。Android向け、Google Playにて。',
-  'footer.privacy': 'プライバシーポリシー', 'footer.imprint': '運営者情報',
+  'footer.privacy': 'プライバシーポリシー', 'footer.imprint': '運営者情報', 'footer.calc531': '5/3/1計算ツール (English)',
   'footer.playMain': 'Google Playで手に入れる',
   'footer.playSub': 'Concept Coach',
   'chart.legend.ok': '目標達成',
@@ -6018,7 +6018,7 @@ sv: {
   'gloss.t10': 'Total vikt',
   'gloss.d10': 'Summan av reps × vikt för alla räknade set i ett pass.',
   'footer.tagline': 'Träningsdagboken för styrkesport. För Android på Google Play.',
-  'footer.privacy': 'Integritetspolicy', 'footer.imprint': 'Utgivaruppgifter',
+  'footer.privacy': 'Integritetspolicy', 'footer.imprint': 'Utgivaruppgifter', 'footer.calc531': '5/3/1-kalkylator (English)',
   'footer.playMain': 'Hämta den på Google Play',
   'footer.playSub': 'Concept Coach',
   'chart.legend.ok': 'Mål uppnått',
@@ -6465,7 +6465,7 @@ tr: {
   'gloss.t10': 'Toplam ağırlık',
   'gloss.d10': 'Bir seanstaki sayılan tüm setler için tekrar × ağırlık toplamı.',
   'footer.tagline': "Güç sporları için antrenman günlüğü. Google Play'de Android için.",
-  'footer.privacy': 'Gizlilik Politikası', 'footer.imprint': 'Künye',
+  'footer.privacy': 'Gizlilik Politikası', 'footer.imprint': 'Künye', 'footer.calc531': '5/3/1 hesaplayıcı (English)',
   'footer.playMain': "Google Play'den indirin",
   'footer.playSub': 'Concept Coach',
   'chart.legend.ok': 'Hedef tutturuldu',
@@ -6912,7 +6912,7 @@ fi: {
   'gloss.t10': 'Kokonaispaino',
   'gloss.d10': 'Toistojen × painon summa kaikille lasketuille sarjoille harjoituksessa.',
   'footer.tagline': 'Harjoituspäiväkirja voimalajeille. Androidille Google Playssa.',
-  'footer.privacy': 'Tietosuojakäytäntö', 'footer.imprint': 'Julkaisutiedot',
+  'footer.privacy': 'Tietosuojakäytäntö', 'footer.imprint': 'Julkaisutiedot', 'footer.calc531': '5/3/1-laskuri (English)',
   'footer.playMain': 'Lataa Google Playsta',
   'footer.playSub': 'Concept Coach',
   'chart.legend.ok': 'Tavoite saavutettu',
@@ -7372,7 +7372,7 @@ el: {
   'gloss.d10': 'Το άθροισμα επαναλήψεις × βάρος για όλα τα μετρημένα σετ σε μια προπόνηση.',
 
   'footer.tagline': 'Το ημερολόγιο προπόνησης για αθλήματα δύναμης. Για Android στο Google Play.',
-  'footer.privacy': 'Πολιτική Απορρήτου', 'footer.imprint': 'Νομική σημείωση',
+  'footer.privacy': 'Πολιτική Απορρήτου', 'footer.imprint': 'Νομική σημείωση', 'footer.calc531': 'Υπολογιστής 5/3/1 (English)',
   'footer.playMain': 'Κατέβασέ το από το Google Play',
   'footer.playSub': 'Concept Coach',
 

@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5/3/1-Rechner: deine Gewichte für alle 4 Wochen</title>
+<meta name="description" content="Kostenloser 5/3/1-Rechner nach Wendler: 1RM eingeben und Trainingsmax, Sätze und Gewichte für Kniebeuge, Bankdrücken, Kreuzheben und Schulterdrücken sehen.">
+<link rel="canonical" href="https://miggelschumacher-a11y.github.io/concept-coach-website/531-rechner/">
+<link rel="alternate" hreflang="de" href="https://miggelschumacher-a11y.github.io/concept-coach-website/531-rechner/">
+<link rel="alternate" hreflang="en" href="https://miggelschumacher-a11y.github.io/concept-coach-website/531-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://miggelschumacher-a11y.github.io/concept-coach-website/531-calculator/">
+<link rel="icon" type="image/png" sizes="192x192" href="../icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Concept Coach">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://miggelschumacher-a11y.github.io/concept-coach-website/531-rechner/">
+<meta property="og:title" content="5/3/1-Rechner: deine Gewichte für alle 4 Wochen">
+<meta property="og:description" content="Kostenloser 5/3/1-Rechner nach Wendler: 1RM eingeben und Trainingsmax, Sätze und Gewichte für Kniebeuge, Bankdrücken, Kreuzheben und Schulterdrücken sehen.">
+<meta property="og:image" content="https://miggelschumacher-a11y.github.io/concept-coach-website/social-preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"5/3/1-Rechner","url":"https://miggelschumacher-a11y.github.io/concept-coach-website/531-rechner/","description":"Kostenloser 5/3/1-Rechner nach Wendler: 1RM eingeben und Trainingsmax, Sätze und Gewichte für Kniebeuge, Bankdrücken, Kreuzheben und Schulterdrücken sehen.","inLanguage":"de","applicationCategory":"HealthApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Person","name":"Michael Schumacher"}}</script>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+:root{color-scheme:light dark;--ground:#eef0f4;--card:#fff;--line:#d3d8e2;--ink:#141820;--muted:#535c6e;--accent:#c4105a;--accent2:#c62a0b}
+@media (prefers-color-scheme:dark){:root{--ground:#14161c;--card:#1c1f27;--line:#30343f;--ink:#f1f2f5;--muted:#a7aebd;--accent:#ff5c9a;--accent2:#ff7a52}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font:17px/1.6 'Barlow',system-ui,sans-serif}
+main,header,footer{max-width:860px;margin:0 auto;padding:0 16px}
+header{display:flex;justify-content:space-between;align-items:center;padding-top:16px;font-family:'Chakra Petch',sans-serif;font-weight:700}
+a{color:var(--accent)}
+header a{text-decoration:none;color:var(--ink)}
+h1,h2,h3{font-family:'Chakra Petch',sans-serif;line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(2rem,6vw,2.8rem);margin:28px 0 8px}
+h2{margin:36px 0 8px;font-size:1.45rem}
+h3{margin:24px 0 8px;font-size:1.1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+label{display:flex;flex-direction:column;gap:4px;font-size:.9rem;color:var(--muted)}
+input,select,button{font:inherit;color:var(--ink);background:var(--ground);border:1px solid var(--line);border-radius:6px;padding:8px 10px;min-width:0;width:100%}
+input{font-family:'IBM Plex Mono',monospace;text-align:right}
+button{cursor:pointer;width:auto;font-weight:600}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.options{margin-top:14px}
+.hint{font-size:.88rem;color:var(--muted);margin:10px 0 0}
+details{margin-top:14px} summary{cursor:pointer;font-weight:600}
+.est{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;align-items:end;margin-top:10px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:right;white-space:nowrap}
+th:first-child{text-align:left}
+th small{display:block;font-weight:400;color:var(--muted);font-size:.78rem}
+td b{font-family:'IBM Plex Mono',monospace;font-size:1.05rem}
+td span{color:var(--muted);font-size:.9rem}
+.play{display:inline-block;background:linear-gradient(100deg,#c4105a,#c62a0b);color:#fff;padding:12px 22px;border-radius:6px;font-weight:600;text-decoration:none}
+.note{font-size:.85rem;color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;padding-bottom:40px;font-size:.9rem}
+@media (max-width:520px){th,td{padding:6px 5px;font-size:.85rem} th small{font-size:.7rem} td b{font-size:.92rem}}
+@media print{header,footer,.card,article,.play,.hint{display:none} body{background:#fff;color:#000;font-size:12px} .week{break-inside:avoid} h1{margin-top:0}}
+</style>
+</head>
+<body>
+<header><a href="../">Concept Coach</a><a href="../531-calculator/" id="switch" hreflang="en" lang="en">English</a></header>
+<main>
+<h1>5/3/1-Rechner</h1>
+<p>Trage dein Maximalgewicht für eine Wiederholung (1RM) ein. Der Rechner zeigt dir für jede der vier Wochen, welches Gewicht auf die Stange gehört.</p>
+<form class="card" id="form">
+<div class="grid">
+<label>Kniebeuge · Dein 1RM<input type="number" inputmode="decimal" min="0" max="2000" step="0.5" id="squat" value="120"></label>
+<label>Bankdrücken · Dein 1RM<input type="number" inputmode="decimal" min="0" max="2000" step="0.5" id="bench" value="90"></label>
+<label>Kreuzheben · Dein 1RM<input type="number" inputmode="decimal" min="0" max="2000" step="0.5" id="deadlift" value="150"></label>
+<label>Schulterdrücken · Dein 1RM<input type="number" inputmode="decimal" min="0" max="2000" step="0.5" id="press" value="60"></label>
+</div>
+<div class="grid options">
+<label>Einheit<select id="unit"><option value="kg" selected>kg</option><option value="lbs">lbs</option></select></label>
+<label>Trainingsmax<select id="share"><option value="90" selected>90 % vom 1RM (empfohlen)</option><option value="85">85 % vom 1RM (vorsichtig)</option><option value="100">100 % (eingetragener Wert ist das Trainingsmax)</option></select></label>
+<label>Zyklus<select id="cycle"><option value="1" selected>1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option></select></label>
+<label>Runden auf<select id="rounding"><option value="1">1</option><option value="2.5" selected>2,5</option><option value="5">5</option></select></label>
+</div>
+<p class="hint">Vorbelegt sind Beispielwerte. Ersetze sie durch deine eigenen. Leere Felder werden ausgelassen.</p>
+<details>
+<summary>1RM unbekannt? Aus einem Satz schätzen</summary>
+<div class="est">
+<label>Für<select id="estLift"><option value="squat">Kniebeuge</option><option value="bench">Bankdrücken</option><option value="deadlift">Kreuzheben</option><option value="press">Schulterdrücken</option></select></label>
+<label>Gewicht<input type="number" inputmode="decimal" min="0" max="2000" step="0.5" id="estWeight"></label>
+<label>Wiederholungen<input type="number" inputmode="numeric" min="1" max="15" step="1" id="estReps"></label>
+<button type="button" id="estApply" disabled>Übernehmen</button>
+</div>
+<p class="hint" aria-live="polite">Geschätztes 1RM: <b id="estOut">–</b></p>
+</details>
+</form>
+<p class="hint">„+“ heißt: so viele saubere Wiederholungen wie möglich, mindestens die genannte Zahl.</p>
+<div id="plan"><section class="week"><h3>Woche 1: 5er-Woche</h3><div class="scroll"><table><thead><tr><th scope="col">Übung (kg)</th><th scope="col">Satz 1<small>65 %</small></th><th scope="col">Satz 2<small>75 %</small></th><th scope="col">Satz 3<small>85 %</small></th></tr></thead><tbody><tr><th scope="row">Kniebeuge<small>Trainingsmax 108 kg</small></th><td><b>70</b> <span>× 5</span></td><td><b>80</b> <span>× 5</span></td><td><b>92,5</b> <span>× 5+</span></td></tr><tr><th scope="row">Bankdrücken<small>Trainingsmax 81 kg</small></th><td><b>52,5</b> <span>× 5</span></td><td><b>60</b> <span>× 5</span></td><td><b>70</b> <span>× 5+</span></td></tr><tr><th scope="row">Kreuzheben<small>Trainingsmax 135 kg</small></th><td><b>87,5</b> <span>× 5</span></td><td><b>102,5</b> <span>× 5</span></td><td><b>115</b> <span>× 5+</span></td></tr><tr><th scope="row">Schulterdrücken<small>Trainingsmax 54 kg</small></th><td><b>35</b> <span>× 5</span></td><td><b>40</b> <span>× 5</span></td><td><b>45</b> <span>× 5+</span></td></tr></tbody></table></div></section><section class="week"><h3>Woche 2: 3er-Woche</h3><div class="scroll"><table><thead><tr><th scope="col">Übung (kg)</th><th scope="col">Satz 1<small>70 %</small></th><th scope="col">Satz 2<small>80 %</small></th><th scope="col">Satz 3<small>90 %</small></th></tr></thead><tbody><tr><th scope="row">Kniebeuge<small>Trainingsmax 108 kg</small></th><td><b>75</b> <span>× 3</span></td><td><b>87,5</b> <span>× 3</span></td><td><b>97,5</b> <span>× 3+</span></td></tr><tr><th scope="row">Bankdrücken<small>Trainingsmax 81 kg</small></th><td><b>57,5</b> <span>× 3</span></td><td><b>65</b> <span>× 3</span></td><td><b>72,5</b> <span>× 3+</span></td></tr><tr><th scope="row">Kreuzheben<small>Trainingsmax 135 kg</small></th><td><b>95</b> <span>× 3</span></td><td><b>107,5</b> <span>× 3</span></td><td><b>122,5</b> <span>× 3+</span></td></tr><tr><th scope="row">Schulterdrücken<small>Trainingsmax 54 kg</small></th><td><b>37,5</b> <span>× 3</span></td><td><b>42,5</b> <span>× 3</span></td><td><b>47,5</b> <span>× 3+</span></td></tr></tbody></table></div></section><section class="week"><h3>Woche 3: 5/3/1-Woche</h3><div class="scroll"><table><thead><tr><th scope="col">Übung (kg)</th><th scope="col">Satz 1<small>75 %</small></th><th scope="col">Satz 2<small>85 %</small></th><th scope="col">Satz 3<small>95 %</small></th></tr></thead><tbody><tr><th scope="row">Kniebeuge<small>Trainingsmax 108 kg</small></th><td><b>80</b> <span>× 5</span></td><td><b>92,5</b> <span>× 3</span></td><td><b>102,5</b> <span>× 1+</span></td></tr><tr><th scope="row">Bankdrücken<small>Trainingsmax 81 kg</small></th><td><b>60</b> <span>× 5</span></td><td><b>70</b> <span>× 3</span></td><td><b>77,5</b> <span>× 1+</span></td></tr><tr><th scope="row">Kreuzheben<small>Trainingsmax 135 kg</small></th><td><b>102,5</b> <span>× 5</span></td><td><b>115</b> <span>× 3</span></td><td><b>127,5</b> <span>× 1+</span></td></tr><tr><th scope="row">Schulterdrücken<small>Trainingsmax 54 kg</small></th><td><b>40</b> <span>× 5</span></td><td><b>45</b> <span>× 3</span></td><td><b>52,5</b> <span>× 1+</span></td></tr></tbody></table></div></section><section class="week"><h3>Woche 4: Deload (Entlastung)</h3><div class="scroll"><table><thead><tr><th scope="col">Übung (kg)</th><th scope="col">Satz 1<small>40 %</small></th><th scope="col">Satz 2<small>50 %</small></th><th scope="col">Satz 3<small>60 %</small></th></tr></thead><tbody><tr><th scope="row">Kniebeuge<small>Trainingsmax 108 kg</small></th><td><b>42,5</b> <span>× 5</span></td><td><b>55</b> <span>× 5</span></td><td><b>65</b> <span>× 5</span></td></tr><tr><th scope="row">Bankdrücken<small>Trainingsmax 81 kg</small></th><td><b>32,5</b> <span>× 5</span></td><td><b>40</b> <span>× 5</span></td><td><b>47,5</b> <span>× 5</span></td></tr><tr><th scope="row">Kreuzheben<small>Trainingsmax 135 kg</small></th><td><b>55</b> <span>× 5</span></td><td><b>67,5</b> <span>× 5</span></td><td><b>80</b> <span>× 5</span></td></tr><tr><th scope="row">Schulterdrücken<small>Trainingsmax 54 kg</small></th><td><b>22,5</b> <span>× 5</span></td><td><b>27,5</b> <span>× 5</span></td><td><b>32,5</b> <span>× 5</span></td></tr></tbody></table></div></section></div>
+<p><button type="button" id="print">Drucken</button></p>
+<p class="hint">Tipp: Speichere die Seite als Lesezeichen, dann bleiben deine Werte erhalten.</p>
+<article>
+<h2>So funktioniert 5/3/1</h2>
+<p>5/3/1 ist ein Kraftprogramm von Jim Wendler. Ein Zyklus dauert vier Wochen: drei Wochen mit steigendem Gewicht und eine leichte Woche zur Erholung. Trainiert werden vier Hauptübungen, meist eine pro Trainingstag.</p>
+<p>Gerechnet wird nicht mit dem echten Maximum, sondern mit dem <strong>Trainingsmax</strong>. Üblich sind 90 % des 1RM, manche starten mit 85 %. So bleibt in den ersten Zyklen Luft nach oben.</p>
+<h2>Rechenbeispiel</h2>
+<p>1RM beim Bankdrücken: 100 kg. Trainingsmax: 90 kg. In Woche 1 sind es 65, 75 und 85 % davon, gerundet auf 2,5 kg: <strong>57,5 kg × 5, 67,5 kg × 5 und 77,5 kg × 5+</strong>.</p>
+<h2>Nach den vier Wochen</h2>
+<p>Das Trainingsmax steigt: um 2,5 kg bei Bankdrücken und Schulterdrücken, um 5 kg bei Kniebeuge und Kreuzheben. Wähle oben den nächsten Zyklus, dann ist die Steigerung eingerechnet. Schaffst du die geforderten Wiederholungen nicht mehr, senke das Trainingsmax und baue neu auf.</p>
+<h2>Häufige Fehler</h2>
+<ul><li><strong>Zu hohes Trainingsmax.</strong> Wer zu schwer beginnt, bleibt früh stecken.</li>
+<li><strong>Bis zum Muskelversagen im letzten Satz.</strong> Höre auf, wenn die Technik leidet.</li>
+<li><strong>Die leichte Woche auslassen.</strong> Sie gehört zum Plan.</li></ul>
+<h2>5/3/1 in der App trainieren</h2>
+<p>Concept Coach enthält den Plan als Vorlage und rechnet die Sätze aus deinem 1RM. Willst du dieselben Gewichte wie hier mit 90 % Trainingsmax, trage bei der Übung unter <strong>„Eigene 1RM“</strong> dein Trainingsmax ein und aktiviere <strong>„Eigenes 1RM“</strong>.</p>
+<p><a class="play" href="https://play.google.com/store/apps/details?id=com.coco.conceptcoach" target="_blank" rel="noopener">Concept Coach bei Google Play</a></p>
+<p class="note">Trainiere mit sauberer Technik und sichere schwere Sätze ab. Der Rechner ersetzt keine Trainings- oder medizinische Beratung. „5/3/1“ ist eine Methode von Jim Wendler. Concept Coach ist eine unabhängige Umsetzung und steht in keiner Verbindung zu ihm.</p>
+</article>
+</main>
+<footer><a href="../">Concept Coach</a> · <a href="../datenschutz.html">Datenschutz</a> · <a href="../impressum.html">Impressum</a></footer>
+<script>
+(function () {
+const WEEKS = [[[65,"5"],[75,"5"],[85,"5+"]],[[70,"3"],[80,"3"],[90,"3+"]],[[75,"5"],[85,"3"],[95,"1+"]],[[40,"5"],[50,"5"],[60,"5"]]];
+const LIFTS = [["squat",5,10,120],["bench",2.5,5,90],["deadlift",5,10,150],["press",2.5,5,60]];
+function roundTo(weight, step) { return Math.round(weight / step) * step; }
+function trainingMax(oneRm, share, cycle, stepPerCycle) { return (oneRm * share) / 100 + (cycle - 1) * stepPerCycle; }
+function setsOf(tm, week, rounding) { return WEEKS[week].map(([percent, reps]) => ({ percent, reps, weight: roundTo((tm * percent) / 100, rounding) })); }
+function estimate(weight, reps) { return weight > 0 && reps > 0 ? (reps === 1 ? weight : weight * (1 + reps / 30)) : 0; }
+function tables(state, text) {
+  const num = (n) => Number(Math.round(n * 100) / 100).toLocaleString(text.locale, { maximumFractionDigits: 2 });
+  return WEEKS.map((week, w) => {
+    const rows = LIFTS.map(([id, stepKg, stepLbs], i) => {
+      const oneRm = state.max[i];
+      if (!(oneRm > 0)) return '';
+      const tm = trainingMax(oneRm, state.share, state.cycle, state.unit === 'lbs' ? stepLbs : stepKg);
+      const cells = setsOf(tm, w, state.rounding)
+        .map((s) => `<td><b>${num(s.weight)}</b> <span>× ${s.reps}</span></td>`).join('');
+      return `<tr><th scope="row">${text.lifts[i]}<small>${text.tm} ${num(tm)} ${state.unit}</small></th>${cells}</tr>`;
+    }).join('');
+    const heads = week.map(([percent], i) => `<th scope="col">${text.set} ${i + 1}<small>${percent} %</small></th>`).join('');
+    return `<section class="week"><h3>${text.weeks[w]}</h3><div class="scroll"><table><thead><tr><th scope="col">${text.lift} (${state.unit})</th>${heads}</tr></thead><tbody>${rows}</tbody></table></div></section>`;
+  }).join('');
+}
+const TEXT = {"locale":"de-DE","lifts":["Kniebeuge","Bankdrücken","Kreuzheben","Schulterdrücken"],"lift":"Übung","set":"Satz","tm":"Trainingsmax","weeks":["Woche 1: 5er-Woche","Woche 2: 3er-Woche","Woche 3: 5/3/1-Woche","Woche 4: Deload (Entlastung)"]};
+const $ = (id) => document.getElementById(id);
+const number = (id) => { const n = parseFloat($(id).value); return n > 0 ? Math.min(n, 2000) : 0; };
+const read = () => ({ max: LIFTS.map(([id]) => number(id)), share: +$('share').value, cycle: +$('cycle').value, rounding: +$('rounding').value, unit: $('unit').value });
+const FIELDS = LIFTS.map(([id]) => id).concat(['unit', 'share', 'cycle', 'rounding']);
+
+// The values stand behind the # of the address: a bookmark keeps them, and nothing is sent or stored.
+function restore() {
+  const given = new URLSearchParams(location.hash.slice(1));
+  for (const id of FIELDS) {
+    if (!given.has(id)) continue;
+    const field = $(id), before = field.value;
+    field.value = given.get(id);
+    if (field.tagName === 'SELECT' && field.value !== given.get(id)) field.value = before;
+  }
+}
+function render() {
+  $('plan').innerHTML = tables(read(), TEXT);
+  $('switch').hash = location.hash;
+}
+function changed() {
+  history.replaceState(null, '', '#' + new URLSearchParams(FIELDS.map((id) => [id, $(id).value])));
+  render();
+}
+let estimated = 0;
+function estimateNow() {
+  const reps = Math.floor(number('estReps'));
+  estimated = reps <= 15 ? Math.round(estimate(number('estWeight'), reps) * 10) / 10 : 0;
+  $('estOut').textContent = estimated ? estimated.toLocaleString(TEXT.locale) + ' ' + $('unit').value : '–';
+  $('estApply').disabled = !estimated;
+}
+for (const id of FIELDS) $(id).addEventListener('input', changed);
+$('unit').addEventListener('input', () => { $('rounding').value = $('unit').value === 'lbs' ? '5' : '2.5'; changed(); estimateNow(); });
+for (const id of ['estWeight', 'estReps']) $(id).addEventListener('input', estimateNow);
+$('estApply').addEventListener('click', () => { $($('estLift').value).value = estimated; changed(); });
+$('form').addEventListener('submit', (e) => e.preventDefault());
+$('print').addEventListener('click', () => window.print());
+window.addEventListener('hashchange', () => { restore(); render(); });
+restore();
+render();
+})();
+</script>
+</body>
+</html>

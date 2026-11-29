@@ -131,17 +131,21 @@ for (const l of langs.filter((x) => x !== SOURCE)) {
   once('<meta property="og:image:alt" content="Concept Coach: Jeder Satz zählt. Jedes Kilo auch.">', '<meta property="og:image:alt" content="Concept Coach">');
   html = html.replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/, (m, a, json, b) =>
     a + JSON.stringify({ ...JSON.parse(json), description, url: urlOf(l), inLanguage: l }) + b);
+  once('href="531-rechner/"', 'href="531-calculator/"');
   // The pages lie one folder down.
   html = outsideCode(html, (part) => outsource(part).replace(/(\s(?:href|src))="(?!https?:|mailto:|tel:|data:|#|\.\.\/|\/)([^"]+)"/g, '$1="../$2"'));
   html = html.replace('<link rel="stylesheet" href="fonts/fonts.css">', '<link rel="stylesheet" href="../fonts/fonts.css">').replace('<script src="i18n.js"></script>', '<script src="../i18n.js"></script>');
-  if (/(href|src)="(fonts\/|i18n\.js|datenschutz\.html|impressum\.html|icon-)/.test(html)) throw new Error(l + ': a link still points into the folder itself');
+  if (/(href|src)="(fonts\/|i18n\.js|datenschutz\.html|impressum\.html|icon-|531-)/.test(html)) throw new Error(l + ': a link still points into the folder itself');
   write(`${l}/index.html`, html.replace(/\n/g, nl));
 }
 for (const [name, bytes] of pictures) write(name, bytes);
 
 const day = new Date().toISOString().slice(0, 10);
 const entry = (loc, extra = '') => `  <url><loc>${loc}</loc><lastmod>${day}</lastmod>${extra}</url>\n`;
+// The calculator pages (tools/build-531.mjs), German and English.
+const calculators = { de: `${SITE}531-rechner/`, en: `${SITE}531-calculator/`, 'x-default': `${SITE}531-calculator/` };
+const calculatorLinks = Object.entries(calculators).map(([l, u]) => `<xhtml:link rel="alternate" hreflang="${l}" href="${u}"/>`).join('');
 const links = [...langs.map((l) => [l, urlOf(l)]), ['x-default', urlOf(FALLBACK)]].map(([l, u]) => `<xhtml:link rel="alternate" hreflang="${l}" href="${u}"/>`).join('');
 write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
-  + langs.map((l) => entry(urlOf(l), links)).join('') + entry(SITE + 'datenschutz.html') + entry(SITE + 'impressum.html') + '</urlset>\n');
+  + langs.map((l) => entry(urlOf(l), links)).join('') + entry(calculators.de, calculatorLinks) + entry(calculators.en, calculatorLinks) + entry(SITE + 'datenschutz.html') + entry(SITE + 'impressum.html') + '</urlset>\n');
 console.log(`${langs.length - 1} language pages, ${pictures.size} pictures`);
